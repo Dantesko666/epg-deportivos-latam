@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <tv generator-info-name="Guia EPG deportivos Latam (prueba)">
-  <channel id="espn.mx">
-    <display-name lang="es">ESPN MX</display-name>
-    <icon src="https://commons.wikimedia.org/wiki/Special:FilePath/ESPN_wordmark.svg?width=512"/>
-  </channel>
   <channel id="espn2.mx">
     <display-name lang="es">ESPN 2 MX</display-name>
     <icon src="https://commons.wikimedia.org/wiki/Special:FilePath/ESPN2_logo.svg?width=512"/>
+  </channel>
+  <channel id="espn.mx">
+    <display-name lang="es">ESPN MX</display-name>
+    <icon src="https://commons.wikimedia.org/wiki/Special:FilePath/ESPN_wordmark.svg?width=512"/>
   </channel>
   <channel id="espn3.mx">
     <display-name lang="es">ESPN 3 MX</display-name>
@@ -486,104 +486,92 @@
   <programme start="20270102030000 +0100" stop="20270102040000 +0100" channel="espn.cl">
     <title lang="es">SportsCenter</title>
   </programme>
-  <programme start="20261230130000 +0100" stop="20261230140000 +0100" channel="espn.mx">
-    <title lang="es">La Máquina: Huiqui ¿el camino hacia una dinastía? (Fútbol picante)</title>
+  <programme start="20261230150000 +0100" stop="20261230160000 +0100" channel="espn.mx">
+    <title lang="es">SportsCenter</title>
   </programme>
-  <programme start="20261230140000 +0100" stop="20261230160000 +0100" channel="espn.mx">
-    <title lang="es">Oklahoma State vs. Clemson</title>
+  <programme start="20261230160000 +0100" stop="20261230170000 +0100" channel="espn.mx">
+    <title lang="es">SportsCenter</title>
   </programme>
-  <programme start="20261230160000 +0100" stop="20261230180000 +0100" channel="espn.mx">
-    <title lang="es">Southampton vs. West Ham Utd.</title>
+  <programme start="20261230170000 +0100" stop="20261230180000 +0100" channel="espn.mx">
+    <title lang="es">SportsCenter</title>
   </programme>
-  <programme start="20261230180000 +0100" stop="20261230190000 +0100" channel="espn.mx">
-    <title lang="es">El rebaño de Milito en 2026</title>
+  <programme start="20261230180000 +0100" stop="20261230203000 +0100" channel="espn.mx">
+    <title lang="es">Abierto de Australia</title>
   </programme>
-  <programme start="20261230190000 +0100" stop="20261230200000 +0100" channel="espn.mx">
-    <title lang="es">México: Selección Mexicana, ¿de ilusión a dudas? (Equipo F)</title>
+  <programme start="20261230203000 +0100" stop="20261230210000 +0100" channel="espn.mx">
+    <title lang="es">Dejen domí del año (Especial de SportsCenter)</title>
   </programme>
-  <programme start="20261230200000 +0100" stop="20261230210000 +0100" channel="espn.mx">
-    <title lang="es">Enfocados en la pasión tricolor</title>
+  <programme start="20261230210000 +0100" stop="20261231003000 +0100" channel="espn.mx">
+    <title lang="es">Penn State vs. Kentucky</title>
   </programme>
-  <programme start="20261230210000 +0100" stop="20261230220000 +0100" channel="espn.mx">
-    <title lang="es">México, el año del rebaño y de los Pumitas</title>
+  <programme start="20261231003000 +0100" stop="20261231013000 +0100" channel="espn.mx">
+    <title lang="es">SportsCenter</title>
   </programme>
-  <programme start="20261230220000 +0100" stop="20261231000000 +0100" channel="espn.mx">
-    <title lang="es">Houston vs. Oregon</title>
-  </programme>
-  <programme start="20261231000000 +0100" stop="20261231003000 +0100" channel="espn.mx">
-    <title lang="es">EFL Highlights</title>
-  </programme>
-  <programme start="20261231003000 +0100" stop="20261231010000 +0100" channel="espn.mx">
-    <title lang="es">NBA esta noche</title>
-  </programme>
-  <programme start="20261231010000 +0100" stop="20261231033000 +0100" channel="espn.mx">
-    <title lang="es">Philadelphia 76ers vs. Phoenix Suns</title>
-  </programme>
-  <programme start="20261231033000 +0100" stop="20261231040000 +0100" channel="espn.mx">
-    <title lang="es">México, el año del rebaño y de los Pumitas</title>
-  </programme>
-  <programme start="20261231040000 +0100" stop="20261231050000 +0100" channel="espn.mx">
-    <title lang="es">Chivas: De vuelta a la gloria</title>
+  <programme start="20261231013000 +0100" stop="20261231050000 +0100" channel="espn.mx">
+    <title lang="es">Miami vs. Utah</title>
   </programme>
   <programme start="20261231050000 +0100" stop="20261231060000 +0100" channel="espn.mx">
-    <title lang="es">Chivas: De vuelta a la gloria</title>
+    <title lang="es">SportsCenter</title>
   </programme>
   <programme start="20261231060000 +0100" stop="20261231070000 +0100" channel="espn.mx">
-    <title lang="es">Chivas: De vuelta a la gloria</title>
+    <title lang="es">SportsCenter</title>
   </programme>
   <programme start="20261231070000 +0100" stop="20261231080000 +0100" channel="espn.mx">
     <title lang="es">SportsCenter</title>
   </programme>
   <programme start="20261231080000 +0100" stop="20261231090000 +0100" channel="espn.mx">
+    <title lang="es">SportsCenter</title>
+  </programme>
+  <programme start="20261231090000 +0100" stop="20261231100000 +0100" channel="espn.mx">
     <title lang="es">Chivas: De vuelta a la gloria</title>
   </programme>
-  <programme start="20261231090000 +0100" stop="20261231110000 +0100" channel="espn.mx">
-    <title lang="es">Ronda final, Medinah Country Club (PGA Tour - Presidents Cup)</title>
+  <programme start="20261231100000 +0100" stop="20261231110000 +0100" channel="espn.mx">
+    <title lang="es">SportsCenter</title>
   </programme>
   <programme start="20261231110000 +0100" stop="20261231120000 +0100" channel="espn.mx">
-    <title lang="es">SportsCenter</title>
+    <title lang="es">Enfocados en la pasión tricolor</title>
   </programme>
   <programme start="20261231120000 +0100" stop="20261231130000 +0100" channel="espn.mx">
-    <title lang="es">SportsCenter</title>
+    <title lang="es">México, el año del rebaño y de los Pumitas</title>
   </programme>
   <programme start="20261231130000 +0100" stop="20261231140000 +0100" channel="espn.mx">
-    <title lang="es">The PLAYERS Championship Official Film</title>
+    <title lang="es">Chivas: De vuelta a la gloria</title>
   </programme>
-  <programme start="20261231140000 +0100" stop="20261231160000 +0100" channel="espn.mx">
-    <title lang="es">Miami vs. Utah</title>
+  <programme start="20261231140000 +0100" stop="20261231150000 +0100" channel="espn.mx">
+    <title lang="es">Chivas: De vuelta a la gloria</title>
   </programme>
-  <programme start="20261231160000 +0100" stop="20261231180000 +0100" channel="espn.mx">
-    <title lang="es">Atl. La Paz vs. Atl. Morelia</title>
-  </programme>
-  <programme start="20261231180000 +0100" stop="20261231190000 +0100" channel="espn.mx">
-    <title lang="es">Rafa, nuevo comandante en la selección mexicana</title>
-  </programme>
-  <programme start="20261231190000 +0100" stop="20261231200000 +0100" channel="espn.mx">
-    <title lang="es">México, el balance de los 4 grandes</title>
-  </programme>
-  <programme start="20261231200000 +0100" stop="20261231210000 +0100" channel="espn.mx">
-    <title lang="es">Enfocados en las leyendas</title>
-  </programme>
-  <programme start="20261231210000 +0100" stop="20261231220000 +0100" channel="espn.mx">
-    <title lang="es">Selección mexicana: del Vasco a Rafa</title>
-  </programme>
-  <programme start="20261231220000 +0100" stop="20261231230000 +0100" channel="espn.mx">
+  <programme start="20261231150000 +0100" stop="20261231160000 +0100" channel="espn.mx">
     <title lang="es">SportsCenter</title>
   </programme>
-  <programme start="20261231230000 +0100" stop="20270101000000 +0100" channel="espn.mx">
-    <title lang="es">NFL Live</title>
+  <programme start="20261231160000 +0100" stop="20261231170000 +0100" channel="espn.mx">
+    <title lang="es">SportsCenter</title>
   </programme>
-  <programme start="20270101000000 +0100" stop="20270101030000 +0100" channel="espn.mx">
-    <title lang="es">David Benavidez vs. Michal Cieslak</title>
+  <programme start="20261231170000 +0100" stop="20261231180000 +0100" channel="espn.mx">
+    <title lang="es">Fin de año 2026</title>
+  </programme>
+  <programme start="20261231180000 +0100" stop="20261231213000 +0100" channel="espn.mx">
+    <title lang="es">Florida vs. Nebraska</title>
+  </programme>
+  <programme start="20261231213000 +0100" stop="20270101010000 +0100" channel="espn.mx">
+    <title lang="es">USC vs. Ole Miss</title>
+  </programme>
+  <programme start="20270101010000 +0100" stop="20270101013000 +0100" channel="espn.mx">
+    <title lang="es">Hugo 50, el nacimiento de la leyenda mexicana</title>
+  </programme>
+  <programme start="20270101013000 +0100" stop="20270101023000 +0100" channel="espn.mx">
+    <title lang="es">Fin de año 2026</title>
+  </programme>
+  <programme start="20270101023000 +0100" stop="20270101030000 +0100" channel="espn.mx">
+    <title lang="es">Dejen domí del año</title>
   </programme>
   <programme start="20270101030000 +0100" stop="20270101040000 +0100" channel="espn.mx">
-    <title lang="es">Selección mexicana: del Vasco a Rafa</title>
+    <title lang="es">Fin de año 2026</title>
   </programme>
   <programme start="20270101040000 +0100" stop="20270101050000 +0100" channel="espn.mx">
     <title lang="es">SportsCenter</title>
   </programme>
   <programme start="20270101050000 +0100" stop="20270101060000 +0100" channel="espn.mx">
-    <title lang="es">América: de Jardine a Almada</title>
+    <title lang="es">SportsCenter</title>
   </programme>
   <programme start="20270101060000 +0100" stop="20270101070000 +0100" channel="espn.mx">
     <title lang="es">América: de Jardine a Almada</title>
@@ -592,16 +580,25 @@
     <title lang="es">Top 100 jugadas del año</title>
   </programme>
   <programme start="20270101080000 +0100" stop="20270101090000 +0100" channel="espn.mx">
+    <title lang="es">Top 100 jugadas del año</title>
+  </programme>
+  <programme start="20270101090000 +0100" stop="20270101100000 +0100" channel="espn.mx">
     <title lang="es">América: de Jardine a Almada</title>
   </programme>
-  <programme start="20270101090000 +0100" stop="20270101110000 +0100" channel="espn.mx">
-    <title lang="es">Carlos Alcaraz vs. Novak Djokovic</title>
+  <programme start="20270101100000 +0100" stop="20270101110000 +0100" channel="espn.mx">
+    <title lang="es">Top 100 jugadas del año</title>
   </programme>
   <programme start="20270101110000 +0100" stop="20270101120000 +0100" channel="espn.mx">
-    <title lang="es">Top 100 jugadas del año</title>
+    <title lang="es">Enfocados en las leyendas</title>
   </programme>
   <programme start="20270101120000 +0100" stop="20270101130000 +0100" channel="espn.mx">
-    <title lang="es">Top 100 jugadas del año</title>
+    <title lang="es">Selección mexicana: del Vasco a Rafa</title>
+  </programme>
+  <programme start="20270101130000 +0100" stop="20270101132000 +0100" channel="espn.mx">
+    <title lang="es">ATP Finals 2026</title>
+  </programme>
+  <programme start="20270101132000 +0100" stop="20270101150000 +0100" channel="espn.mx">
+    <title lang="es">Millwall vs. Wolverhampton Wanderers</title>
   </programme>
   <programme start="20261230040000 +0100" stop="20261230050000 +0100" channel="espn2.ar">
     <title lang="es">El Show de la Copa Libertadores - Fase de grupos</title>
@@ -930,59 +927,59 @@
   <programme start="20270102020000 +0100" stop="20270102040000 +0100" channel="espn2.cl">
     <title lang="es">Leeds United vs. Everton</title>
   </programme>
-  <programme start="20261230130000 +0100" stop="20261230140000 +0100" channel="espn2.mx">
-    <title lang="es">SportsCenter</title>
-  </programme>
-  <programme start="20261230140000 +0100" stop="20261230150000 +0100" channel="espn2.mx">
-    <title lang="es">SportsCenter</title>
-  </programme>
   <programme start="20261230150000 +0100" stop="20261230160000 +0100" channel="espn2.mx">
-    <title lang="es">SportsCenter</title>
+    <title lang="es">La Máquina: Huiqui ¿el camino hacia una dinastía? (Fútbol picante)</title>
   </programme>
-  <programme start="20261230160000 +0100" stop="20261230183000 +0100" channel="espn2.mx">
-    <title lang="es">Abierto de Australia</title>
+  <programme start="20261230160000 +0100" stop="20261230180000 +0100" channel="espn2.mx">
+    <title lang="es">Oklahoma State vs. Clemson</title>
   </programme>
-  <programme start="20261230183000 +0100" stop="20261230190000 +0100" channel="espn2.mx">
-    <title lang="es">Dejen domí del año (Especial de SportsCenter)</title>
+  <programme start="20261230180000 +0100" stop="20261230200000 +0100" channel="espn2.mx">
+    <title lang="es">Southampton vs. West Ham Utd.</title>
   </programme>
-  <programme start="20261230190000 +0100" stop="20261230223000 +0100" channel="espn2.mx">
-    <title lang="es">Penn State vs. Kentucky</title>
+  <programme start="20261230200000 +0100" stop="20261230210000 +0100" channel="espn2.mx">
+    <title lang="es">El rebaño de Milito en 2026</title>
   </programme>
-  <programme start="20261230223000 +0100" stop="20261230233000 +0100" channel="espn2.mx">
-    <title lang="es">SportsCenter</title>
+  <programme start="20261230210000 +0100" stop="20261230220000 +0100" channel="espn2.mx">
+    <title lang="es">México: Selección Mexicana, ¿de ilusión a dudas? (Equipo F)</title>
   </programme>
-  <programme start="20261230233000 +0100" stop="20261231030000 +0100" channel="espn2.mx">
-    <title lang="es">Miami vs. Utah</title>
+  <programme start="20261230220000 +0100" stop="20261230230000 +0100" channel="espn2.mx">
+    <title lang="es">Enfocados en la pasión tricolor</title>
   </programme>
-  <programme start="20261231030000 +0100" stop="20261231040000 +0100" channel="espn2.mx">
-    <title lang="es">SportsCenter</title>
+  <programme start="20261230230000 +0100" stop="20261231000000 +0100" channel="espn2.mx">
+    <title lang="es">México, el año del rebaño y de los Pumitas</title>
   </programme>
-  <programme start="20261231040000 +0100" stop="20261231050000 +0100" channel="espn2.mx">
-    <title lang="es">SportsCenter</title>
+  <programme start="20261231000000 +0100" stop="20261231020000 +0100" channel="espn2.mx">
+    <title lang="es">Houston vs. Oregon</title>
   </programme>
-  <programme start="20261231050000 +0100" stop="20261231060000 +0100" channel="espn2.mx">
-    <title lang="es">SportsCenter</title>
+  <programme start="20261231020000 +0100" stop="20261231023000 +0100" channel="espn2.mx">
+    <title lang="es">EFL Highlights</title>
+  </programme>
+  <programme start="20261231023000 +0100" stop="20261231030000 +0100" channel="espn2.mx">
+    <title lang="es">NBA esta noche</title>
+  </programme>
+  <programme start="20261231030000 +0100" stop="20261231053000 +0100" channel="espn2.mx">
+    <title lang="es">Philadelphia 76ers vs. Phoenix Suns</title>
+  </programme>
+  <programme start="20261231053000 +0100" stop="20261231060000 +0100" channel="espn2.mx">
+    <title lang="es">México, el año del rebaño y de los Pumitas</title>
   </programme>
   <programme start="20261231060000 +0100" stop="20261231070000 +0100" channel="espn2.mx">
-    <title lang="es">SportsCenter</title>
+    <title lang="es">Chivas: De vuelta a la gloria</title>
   </programme>
   <programme start="20261231070000 +0100" stop="20261231080000 +0100" channel="espn2.mx">
     <title lang="es">Chivas: De vuelta a la gloria</title>
   </programme>
   <programme start="20261231080000 +0100" stop="20261231090000 +0100" channel="espn2.mx">
-    <title lang="es">SportsCenter</title>
+    <title lang="es">Chivas: De vuelta a la gloria</title>
   </programme>
   <programme start="20261231090000 +0100" stop="20261231100000 +0100" channel="espn2.mx">
-    <title lang="es">Enfocados en la pasión tricolor</title>
+    <title lang="es">SportsCenter</title>
   </programme>
   <programme start="20261231100000 +0100" stop="20261231110000 +0100" channel="espn2.mx">
-    <title lang="es">México, el año del rebaño y de los Pumitas</title>
-  </programme>
-  <programme start="20261231110000 +0100" stop="20261231120000 +0100" channel="espn2.mx">
     <title lang="es">Chivas: De vuelta a la gloria</title>
   </programme>
-  <programme start="20261231120000 +0100" stop="20261231130000 +0100" channel="espn2.mx">
-    <title lang="es">Chivas: De vuelta a la gloria</title>
+  <programme start="20261231110000 +0100" stop="20261231130000 +0100" channel="espn2.mx">
+    <title lang="es">Ronda final, Medinah Country Club (PGA Tour - Presidents Cup)</title>
   </programme>
   <programme start="20261231130000 +0100" stop="20261231140000 +0100" channel="espn2.mx">
     <title lang="es">SportsCenter</title>
@@ -991,58 +988,61 @@
     <title lang="es">SportsCenter</title>
   </programme>
   <programme start="20261231150000 +0100" stop="20261231160000 +0100" channel="espn2.mx">
-    <title lang="es">Fin de año 2026</title>
+    <title lang="es">The PLAYERS Championship Official Film</title>
   </programme>
-  <programme start="20261231160000 +0100" stop="20261231193000 +0100" channel="espn2.mx">
-    <title lang="es">Florida vs. Nebraska</title>
+  <programme start="20261231160000 +0100" stop="20261231180000 +0100" channel="espn2.mx">
+    <title lang="es">Miami vs. Utah</title>
   </programme>
-  <programme start="20261231193000 +0100" stop="20261231230000 +0100" channel="espn2.mx">
-    <title lang="es">USC vs. Ole Miss</title>
+  <programme start="20261231180000 +0100" stop="20261231200000 +0100" channel="espn2.mx">
+    <title lang="es">Atl. La Paz vs. Atl. Morelia</title>
   </programme>
-  <programme start="20261231230000 +0100" stop="20261231233000 +0100" channel="espn2.mx">
-    <title lang="es">Hugo 50, el nacimiento de la leyenda mexicana</title>
+  <programme start="20261231200000 +0100" stop="20261231210000 +0100" channel="espn2.mx">
+    <title lang="es">Rafa, nuevo comandante en la selección mexicana</title>
   </programme>
-  <programme start="20261231233000 +0100" stop="20270101003000 +0100" channel="espn2.mx">
-    <title lang="es">Fin de año 2026</title>
+  <programme start="20261231210000 +0100" stop="20261231220000 +0100" channel="espn2.mx">
+    <title lang="es">México, el balance de los 4 grandes</title>
   </programme>
-  <programme start="20270101003000 +0100" stop="20270101010000 +0100" channel="espn2.mx">
-    <title lang="es">Dejen domí del año</title>
+  <programme start="20261231220000 +0100" stop="20261231230000 +0100" channel="espn2.mx">
+    <title lang="es">Enfocados en las leyendas</title>
+  </programme>
+  <programme start="20261231230000 +0100" stop="20270101000000 +0100" channel="espn2.mx">
+    <title lang="es">Selección mexicana: del Vasco a Rafa</title>
+  </programme>
+  <programme start="20270101000000 +0100" stop="20270101010000 +0100" channel="espn2.mx">
+    <title lang="es">SportsCenter</title>
   </programme>
   <programme start="20270101010000 +0100" stop="20270101020000 +0100" channel="espn2.mx">
-    <title lang="es">Fin de año 2026</title>
+    <title lang="es">NFL Live</title>
   </programme>
-  <programme start="20270101020000 +0100" stop="20270101030000 +0100" channel="espn2.mx">
-    <title lang="es">SportsCenter</title>
-  </programme>
-  <programme start="20270101030000 +0100" stop="20270101040000 +0100" channel="espn2.mx">
-    <title lang="es">SportsCenter</title>
-  </programme>
-  <programme start="20270101040000 +0100" stop="20270101050000 +0100" channel="espn2.mx">
-    <title lang="es">América: de Jardine a Almada</title>
+  <programme start="20270101020000 +0100" stop="20270101050000 +0100" channel="espn2.mx">
+    <title lang="es">David Benavidez vs. Michal Cieslak</title>
   </programme>
   <programme start="20270101050000 +0100" stop="20270101060000 +0100" channel="espn2.mx">
-    <title lang="es">Top 100 jugadas del año</title>
+    <title lang="es">Selección mexicana: del Vasco a Rafa</title>
   </programme>
   <programme start="20270101060000 +0100" stop="20270101070000 +0100" channel="espn2.mx">
-    <title lang="es">Top 100 jugadas del año</title>
+    <title lang="es">SportsCenter</title>
   </programme>
   <programme start="20270101070000 +0100" stop="20270101080000 +0100" channel="espn2.mx">
     <title lang="es">América: de Jardine a Almada</title>
   </programme>
   <programme start="20270101080000 +0100" stop="20270101090000 +0100" channel="espn2.mx">
-    <title lang="es">Top 100 jugadas del año</title>
+    <title lang="es">América: de Jardine a Almada</title>
   </programme>
   <programme start="20270101090000 +0100" stop="20270101100000 +0100" channel="espn2.mx">
-    <title lang="es">Enfocados en las leyendas</title>
+    <title lang="es">Top 100 jugadas del año</title>
   </programme>
   <programme start="20270101100000 +0100" stop="20270101110000 +0100" channel="espn2.mx">
-    <title lang="es">Selección mexicana: del Vasco a Rafa</title>
+    <title lang="es">América: de Jardine a Almada</title>
   </programme>
-  <programme start="20270101110000 +0100" stop="20270101112000 +0100" channel="espn2.mx">
-    <title lang="es">ATP Finals 2026</title>
+  <programme start="20270101110000 +0100" stop="20270101130000 +0100" channel="espn2.mx">
+    <title lang="es">Carlos Alcaraz vs. Novak Djokovic</title>
   </programme>
-  <programme start="20270101112000 +0100" stop="20270101130000 +0100" channel="espn2.mx">
-    <title lang="es">Millwall vs. Wolverhampton Wanderers</title>
+  <programme start="20270101130000 +0100" stop="20270101140000 +0100" channel="espn2.mx">
+    <title lang="es">Top 100 jugadas del año</title>
+  </programme>
+  <programme start="20270101140000 +0100" stop="20270101150000 +0100" channel="espn2.mx">
+    <title lang="es">Top 100 jugadas del año</title>
   </programme>
   <programme start="20261230040000 +0100" stop="20261230063000 +0100" channel="espn3.ar">
     <title lang="es">Anaheim Ducks vs. Toronto Maple Leafs - NHL</title>
