@@ -1362,11 +1362,329 @@
   <programme start="20270101120000 +0100" stop="20270101140000 +0100" channel="espn3.mx">
     <title lang="es">Get Up!</title>
   </programme>
-  <programme start="20261230203000 +0100" stop="20261230223000 +0100" channel="espn4.ar">
+  <programme start="20261230040000 +0100" stop="20261230050000 +0100" channel="espn4.ar">
+    <title lang="es">ESPN Compact - UEFA Champions League: Atlético de Madrid vs. Arsenal</title>
+  </programme>
+  <programme start="20261230050000 +0100" stop="20261230060000 +0100" channel="espn4.ar">
+    <title lang="es">ESPN Compact - UEFA Champions League: Arsenal vs. Atlético de Madrid</title>
+  </programme>
+  <programme start="20261230060000 +0100" stop="20261230070000 +0100" channel="espn4.ar">
+    <title lang="es">ESPN Compact - UEFA Champions League: Bayern Munich vs. PSG</title>
+  </programme>
+  <programme start="20261230070000 +0100" stop="20261230080000 +0100" channel="espn4.ar">
+    <title lang="es">ESPN Compact - UEFA Champions League: PSG vs. Arsenal</title>
+  </programme>
+  <programme start="20261230080000 +0100" stop="20261230090000 +0100" channel="espn4.ar">
+    <title lang="es">Premier Padel - Sánchez/Ustero vs. Josemaria/Gonzalez</title>
+  </programme>
+  <programme start="20261230090000 +0100" stop="20261230100000 +0100" channel="espn4.ar">
+    <title lang="es">Premier Padel - Pretoria, finales masculina y femenina (pista secundaria)</title>
+  </programme>
+  <programme start="20261230100000 +0100" stop="20261230110000 +0100" channel="espn4.ar">
+    <title lang="es">Premier Padel - Kuwait Major: final femenina</title>
+  </programme>
+  <programme start="20261230110000 +0100" stop="20261230120000 +0100" channel="espn4.ar">
+    <title lang="es">Premier Padel - Kuwait Major: final masculina</title>
+  </programme>
+  <programme start="20261230120000 +0100" stop="20261230130000 +0100" channel="espn4.ar">
+    <title lang="es">ESPN Compact - Premier Pádel México Major: final femenina</title>
+  </programme>
+  <programme start="20261230130000 +0100" stop="20261230140000 +0100" channel="espn4.ar">
+    <title lang="es">ESPN Compact - Premier Pádel México Major: final masculina</title>
+  </programme>
+  <programme start="20261230140000 +0100" stop="20261230155500 +0100" channel="espn4.ar">
+    <title lang="es">Tenis Australian Open 2026 - Final femenina</title>
+  </programme>
+  <programme start="20261230155500 +0100" stop="20261230165500 +0100" channel="espn4.ar">
+    <title lang="es">Wimbledon Official Film 2026</title>
+  </programme>
+  <programme start="20261230165500 +0100" stop="20261230185000 +0100" channel="espn4.ar">
+    <title lang="es">Tenis US Open 2026 - Final femenina: Aryna Sabalenka vs. Elena Rybakina</title>
+  </programme>
+  <programme start="20261230185000 +0100" stop="20261230195000 +0100" channel="espn4.ar">
+    <title lang="es">Laver Cup Review Show</title>
+  </programme>
+  <programme start="20261230195000 +0100" stop="20261230202000 +0100" channel="espn4.ar">
+    <title lang="es">Vuelta a España 2026</title>
+  </programme>
+  <programme start="20261230202000 +0100" stop="20261230223000 +0100" channel="espn4.ar">
     <title lang="es">Crystal Palace vs. Bournemouth - Premier League</title>
   </programme>
-  <programme start="20261230203000 +0100" stop="20261230223000 +0100" channel="espn4.cl">
+  <programme start="20261230223000 +0100" stop="20261231003000 +0100" channel="espn4.ar">
+    <title lang="es">Copa Mundial de Hockey Femenino FIH 2026 - Semifinal 2: Argentina vs. Australia</title>
+  </programme>
+  <programme start="20261231003000 +0100" stop="20261231010000 +0100" channel="espn4.ar">
+    <title lang="es">Rugby de Francia - Highlights del Campeonato de Francia</title>
+  </programme>
+  <programme start="20261231010000 +0100" stop="20261231013000 +0100" channel="espn4.ar">
+    <title lang="es">FIM Road Racing World Championship Highlights</title>
+  </programme>
+  <programme start="20261231013000 +0100" stop="20261231050000 +0100" channel="espn4.ar">
+    <title lang="es">Cuartos de final CFP: Fiesta Bowl - Miami vs. Utah</title>
+  </programme>
+  <programme start="20261231050000 +0100" stop="20261231060000 +0100" channel="espn4.ar">
+    <title lang="es">ESPN Compact - Moto2: Reino Unido</title>
+  </programme>
+  <programme start="20261231060000 +0100" stop="20261231070000 +0100" channel="espn4.ar">
+    <title lang="es">Campeonato Mundial de MotoGP - Gran Premio de Japón: carrera esprint</title>
+  </programme>
+  <programme start="20261231070000 +0100" stop="20261231080000 +0100" channel="espn4.ar">
+    <title lang="es">ESPN Compact - Moto2: Malasia</title>
+  </programme>
+  <programme start="20261231080000 +0100" stop="20261231100000 +0100" channel="espn4.ar">
+    <title lang="es">Nations Championship 2026 - Nueva Zelanda vs. Francia</title>
+  </programme>
+  <programme start="20261231100000 +0100" stop="20261231120000 +0100" channel="espn4.ar">
+    <title lang="es">Nations Championship 2026 - Australia vs. Irlanda</title>
+  </programme>
+  <programme start="20261231120000 +0100" stop="20261231140000 +0100" channel="espn4.ar">
+    <title lang="es">Nations Championship 2026 - Australia vs. Francia</title>
+  </programme>
+  <programme start="20261231140000 +0100" stop="20261231160000 +0100" channel="espn4.ar">
+    <title lang="es">Países Bajos vs. Argentina - Hockey</title>
+  </programme>
+  <programme start="20261231160000 +0100" stop="20261231180000 +0100" channel="espn4.ar">
+    <title lang="es">Copa Mundial de Hockey Femenino FIH 2026 - Semifinal 2: Argentina vs. Australia</title>
+  </programme>
+  <programme start="20261231180000 +0100" stop="20261231200000 +0100" channel="espn4.ar">
+    <title lang="es">Copa Mundial de Hockey Femenino FIH 2026 - Países Bajos vs. Argentina</title>
+  </programme>
+  <programme start="20261231200000 +0100" stop="20261231210000 +0100" channel="espn4.ar">
+    <title lang="es">Atlético Mineiro vs. Boca Juniors - Copa Sudamericana</title>
+  </programme>
+  <programme start="20261231210000 +0100" stop="20261231220000 +0100" channel="espn4.ar">
+    <title lang="es">ESPN Compact - UEFA Champions League: PSG vs. Bayern Munich</title>
+  </programme>
+  <programme start="20261231220000 +0100" stop="20261231230000 +0100" channel="espn4.ar">
+    <title lang="es">ESPN Compact - UEFA Champions League: Atlético de Madrid vs. Arsenal</title>
+  </programme>
+  <programme start="20261231230000 +0100" stop="20270101000000 +0100" channel="espn4.ar">
+    <title lang="es">ESPN Compact - UEFA Champions League: Arsenal vs. Atlético de Madrid</title>
+  </programme>
+  <programme start="20270101000000 +0100" stop="20270101010000 +0100" channel="espn4.ar">
+    <title lang="es">ESPN Compact - UEFA Champions League: Bayern Munich vs. PSG</title>
+  </programme>
+  <programme start="20270101010000 +0100" stop="20270101020000 +0100" channel="espn4.ar">
+    <title lang="es">ESPN Compact - UEFA Champions League: PSG vs. Arsenal</title>
+  </programme>
+  <programme start="20270101020000 +0100" stop="20270101030000 +0100" channel="espn4.ar">
+    <title lang="es">ESPN Knockout - Lo mejor del año</title>
+  </programme>
+  <programme start="20270101030000 +0100" stop="20270101050000 +0100" channel="espn4.ar">
+    <title lang="es">ESPN Knockout - Errol Spence Jr. vs. Tim Tszyu</title>
+  </programme>
+  <programme start="20270101050000 +0100" stop="20270101060000 +0100" channel="espn4.ar">
+    <title lang="es">Wimbledon Official Film 2026</title>
+  </programme>
+  <programme start="20270101060000 +0100" stop="20270101070000 +0100" channel="espn4.ar">
+    <title lang="es">ESPN Tenis - Lo mejor de los M1000</title>
+  </programme>
+  <programme start="20270101070000 +0100" stop="20270101080000 +0100" channel="espn4.ar">
+    <title lang="es">ESPN Tenis - Las 50 mejores jugadas de 2026</title>
+  </programme>
+  <programme start="20270101080000 +0100" stop="20270101100000 +0100" channel="espn4.ar">
+    <title lang="es">Polo - Abierto de Hurlingham, final: La Natividad La Dolfina vs. La Hache</title>
+  </programme>
+  <programme start="20270101100000 +0100" stop="20270101120000 +0100" channel="espn4.ar">
+    <title lang="es">Polo - Abierto de Tortugas, final: La Hache Polo Team vs. La Natividad La Dolfina</title>
+  </programme>
+  <programme start="20270101120000 +0100" stop="20270101140000 +0100" channel="espn4.ar">
+    <title lang="es">Polo - Abierto de Palermo, final</title>
+  </programme>
+  <programme start="20270101140000 +0100" stop="20270101143000 +0100" channel="espn4.ar">
+    <title lang="es">Aguas Arriba</title>
+  </programme>
+  <programme start="20270101143000 +0100" stop="20270101150000 +0100" channel="espn4.ar">
+    <title lang="es">Acción de la NBA</title>
+  </programme>
+  <programme start="20270101150000 +0100" stop="20270101160000 +0100" channel="espn4.ar">
+    <title lang="es">ESPN Compact - UEFA Champions League: Arsenal vs. Atlético de Madrid</title>
+  </programme>
+  <programme start="20270101160000 +0100" stop="20270101170000 +0100" channel="espn4.ar">
+    <title lang="es">ESPN Compact - UEFA Champions League: Bayern Munich vs. PSG</title>
+  </programme>
+  <programme start="20270101170000 +0100" stop="20270101180000 +0100" channel="espn4.ar">
+    <title lang="es">ESPN Compact - UEFA Champions League: PSG vs. Arsenal</title>
+  </programme>
+  <programme start="20270101180000 +0100" stop="20270101213000 +0100" channel="espn4.ar">
+    <title lang="es">Cuartos de final CFP: Cotton Bowl Classic - Iowa vs. Notre Dame</title>
+  </programme>
+  <programme start="20270101213000 +0100" stop="20270101220000 +0100" channel="espn4.ar">
+    <title lang="es">FIM Road Racing World Championship Highlights</title>
+  </programme>
+  <programme start="20270101220000 +0100" stop="20270102013000 +0100" channel="espn4.ar">
+    <title lang="es">Cuartos de final CFP: Peach Bowl - BYU vs. Georgia</title>
+  </programme>
+  <programme start="20270102013000 +0100" stop="20270102020000 +0100" channel="espn4.ar">
+    <title lang="es">FIM Road Racing World Championship Highlights</title>
+  </programme>
+  <programme start="20270102020000 +0100" stop="20270102053000 +0100" channel="espn4.ar">
+    <title lang="es">Cuartos de final CFP: Rose Bowl - Texas vs. Wake Forest</title>
+  </programme>
+  <programme start="20270102053000 +0100" stop="20270102073000 +0100" channel="espn4.ar">
+    <title lang="es">Tenis US Open 2026 - Final femenina: Aryna Sabalenka vs. Elena Rybakina</title>
+  </programme>
+  <programme start="20261230040000 +0100" stop="20261230050000 +0100" channel="espn4.cl">
+    <title lang="es">ESPN Compact - UEFA Champions League: Atlético de Madrid vs. Arsenal</title>
+  </programme>
+  <programme start="20261230050000 +0100" stop="20261230060000 +0100" channel="espn4.cl">
+    <title lang="es">ESPN Compact - UEFA Champions League: Arsenal vs. Atlético de Madrid</title>
+  </programme>
+  <programme start="20261230060000 +0100" stop="20261230070000 +0100" channel="espn4.cl">
+    <title lang="es">ESPN Compact - UEFA Champions League: Bayern Munich vs. PSG</title>
+  </programme>
+  <programme start="20261230070000 +0100" stop="20261230080000 +0100" channel="espn4.cl">
+    <title lang="es">ESPN Compact - UEFA Champions League: PSG vs. Arsenal</title>
+  </programme>
+  <programme start="20261230080000 +0100" stop="20261230090000 +0100" channel="espn4.cl">
+    <title lang="es">Premier Padel - Sánchez/Ustero vs. Josemaria/Gonzalez</title>
+  </programme>
+  <programme start="20261230090000 +0100" stop="20261230100000 +0100" channel="espn4.cl">
+    <title lang="es">Premier Padel - Pretoria, finales masculina y femenina (pista secundaria)</title>
+  </programme>
+  <programme start="20261230100000 +0100" stop="20261230110000 +0100" channel="espn4.cl">
+    <title lang="es">Premier Padel - Kuwait Major: final femenina</title>
+  </programme>
+  <programme start="20261230110000 +0100" stop="20261230120000 +0100" channel="espn4.cl">
+    <title lang="es">Premier Padel - Kuwait Major: final masculina</title>
+  </programme>
+  <programme start="20261230120000 +0100" stop="20261230130000 +0100" channel="espn4.cl">
+    <title lang="es">ESPN Compact - Premier Pádel México Major: final femenina</title>
+  </programme>
+  <programme start="20261230130000 +0100" stop="20261230140000 +0100" channel="espn4.cl">
+    <title lang="es">ESPN Compact - Premier Pádel México Major: final masculina</title>
+  </programme>
+  <programme start="20261230140000 +0100" stop="20261230155500 +0100" channel="espn4.cl">
+    <title lang="es">Tenis Australian Open 2026 - Final femenina</title>
+  </programme>
+  <programme start="20261230155500 +0100" stop="20261230165500 +0100" channel="espn4.cl">
+    <title lang="es">Wimbledon Official Film 2026</title>
+  </programme>
+  <programme start="20261230165500 +0100" stop="20261230185000 +0100" channel="espn4.cl">
+    <title lang="es">Tenis US Open 2026 - Final femenina: Aryna Sabalenka vs. Elena Rybakina</title>
+  </programme>
+  <programme start="20261230185000 +0100" stop="20261230195000 +0100" channel="espn4.cl">
+    <title lang="es">Laver Cup Review Show</title>
+  </programme>
+  <programme start="20261230195000 +0100" stop="20261230202000 +0100" channel="espn4.cl">
+    <title lang="es">Vuelta a España 2026</title>
+  </programme>
+  <programme start="20261230202000 +0100" stop="20261230223000 +0100" channel="espn4.cl">
     <title lang="es">Crystal Palace vs. Bournemouth - Premier League</title>
+  </programme>
+  <programme start="20261230223000 +0100" stop="20261231003000 +0100" channel="espn4.cl">
+    <title lang="es">Copa Mundial de Hockey Femenino FIH 2026 - Semifinal 2: Argentina vs. Australia</title>
+  </programme>
+  <programme start="20261231003000 +0100" stop="20261231010000 +0100" channel="espn4.cl">
+    <title lang="es">Rugby de Francia - Highlights del Campeonato de Francia</title>
+  </programme>
+  <programme start="20261231010000 +0100" stop="20261231013000 +0100" channel="espn4.cl">
+    <title lang="es">FIM Road Racing World Championship Highlights</title>
+  </programme>
+  <programme start="20261231013000 +0100" stop="20261231050000 +0100" channel="espn4.cl">
+    <title lang="es">Cuartos de final CFP: Fiesta Bowl - Miami vs. Utah</title>
+  </programme>
+  <programme start="20261231050000 +0100" stop="20261231060000 +0100" channel="espn4.cl">
+    <title lang="es">ESPN Compact - Moto2: Reino Unido</title>
+  </programme>
+  <programme start="20261231060000 +0100" stop="20261231070000 +0100" channel="espn4.cl">
+    <title lang="es">Campeonato Mundial de MotoGP - Gran Premio de Japón: carrera esprint</title>
+  </programme>
+  <programme start="20261231070000 +0100" stop="20261231080000 +0100" channel="espn4.cl">
+    <title lang="es">ESPN Compact - Moto2: Malasia</title>
+  </programme>
+  <programme start="20261231080000 +0100" stop="20261231100000 +0100" channel="espn4.cl">
+    <title lang="es">Nations Championship 2026 - Nueva Zelanda vs. Francia</title>
+  </programme>
+  <programme start="20261231100000 +0100" stop="20261231120000 +0100" channel="espn4.cl">
+    <title lang="es">Nations Championship 2026 - Australia vs. Irlanda</title>
+  </programme>
+  <programme start="20261231120000 +0100" stop="20261231140000 +0100" channel="espn4.cl">
+    <title lang="es">Nations Championship 2026 - Australia vs. Francia</title>
+  </programme>
+  <programme start="20261231140000 +0100" stop="20261231160000 +0100" channel="espn4.cl">
+    <title lang="es">Países Bajos vs. Argentina - Hockey</title>
+  </programme>
+  <programme start="20261231160000 +0100" stop="20261231180000 +0100" channel="espn4.cl">
+    <title lang="es">Copa Mundial de Hockey Femenino FIH 2026 - Semifinal 2: Argentina vs. Australia</title>
+  </programme>
+  <programme start="20261231180000 +0100" stop="20261231200000 +0100" channel="espn4.cl">
+    <title lang="es">Copa Mundial de Hockey Femenino FIH 2026 - Países Bajos vs. Argentina</title>
+  </programme>
+  <programme start="20261231200000 +0100" stop="20261231210000 +0100" channel="espn4.cl">
+    <title lang="es">Atlético Mineiro vs. Boca Juniors - Copa Sudamericana</title>
+  </programme>
+  <programme start="20261231210000 +0100" stop="20261231220000 +0100" channel="espn4.cl">
+    <title lang="es">ESPN Compact - UEFA Champions League: PSG vs. Bayern Munich</title>
+  </programme>
+  <programme start="20261231220000 +0100" stop="20261231230000 +0100" channel="espn4.cl">
+    <title lang="es">ESPN Compact - UEFA Champions League: Atlético de Madrid vs. Arsenal</title>
+  </programme>
+  <programme start="20261231230000 +0100" stop="20270101000000 +0100" channel="espn4.cl">
+    <title lang="es">ESPN Compact - UEFA Champions League: Arsenal vs. Atlético de Madrid</title>
+  </programme>
+  <programme start="20270101000000 +0100" stop="20270101010000 +0100" channel="espn4.cl">
+    <title lang="es">ESPN Compact - UEFA Champions League: Bayern Munich vs. PSG</title>
+  </programme>
+  <programme start="20270101010000 +0100" stop="20270101020000 +0100" channel="espn4.cl">
+    <title lang="es">ESPN Compact - UEFA Champions League: PSG vs. Arsenal</title>
+  </programme>
+  <programme start="20270101020000 +0100" stop="20270101030000 +0100" channel="espn4.cl">
+    <title lang="es">ESPN Knockout - Lo mejor del año</title>
+  </programme>
+  <programme start="20270101030000 +0100" stop="20270101050000 +0100" channel="espn4.cl">
+    <title lang="es">ESPN Knockout - Errol Spence Jr. vs. Tim Tszyu</title>
+  </programme>
+  <programme start="20270101050000 +0100" stop="20270101060000 +0100" channel="espn4.cl">
+    <title lang="es">Wimbledon Official Film 2026</title>
+  </programme>
+  <programme start="20270101060000 +0100" stop="20270101070000 +0100" channel="espn4.cl">
+    <title lang="es">ESPN Tenis - Lo mejor de los M1000</title>
+  </programme>
+  <programme start="20270101070000 +0100" stop="20270101080000 +0100" channel="espn4.cl">
+    <title lang="es">ESPN Tenis - Las 50 mejores jugadas de 2026</title>
+  </programme>
+  <programme start="20270101080000 +0100" stop="20270101100000 +0100" channel="espn4.cl">
+    <title lang="es">Polo - Abierto de Hurlingham, final: La Natividad La Dolfina vs. La Hache</title>
+  </programme>
+  <programme start="20270101100000 +0100" stop="20270101120000 +0100" channel="espn4.cl">
+    <title lang="es">Polo - Abierto de Tortugas, final: La Hache Polo Team vs. La Natividad La Dolfina</title>
+  </programme>
+  <programme start="20270101120000 +0100" stop="20270101140000 +0100" channel="espn4.cl">
+    <title lang="es">Polo - Abierto de Palermo, final</title>
+  </programme>
+  <programme start="20270101140000 +0100" stop="20270101143000 +0100" channel="espn4.cl">
+    <title lang="es">Aguas Arriba</title>
+  </programme>
+  <programme start="20270101143000 +0100" stop="20270101150000 +0100" channel="espn4.cl">
+    <title lang="es">Acción de la NBA</title>
+  </programme>
+  <programme start="20270101150000 +0100" stop="20270101160000 +0100" channel="espn4.cl">
+    <title lang="es">ESPN Compact - UEFA Champions League: Arsenal vs. Atlético de Madrid</title>
+  </programme>
+  <programme start="20270101160000 +0100" stop="20270101170000 +0100" channel="espn4.cl">
+    <title lang="es">ESPN Compact - UEFA Champions League: Bayern Munich vs. PSG</title>
+  </programme>
+  <programme start="20270101170000 +0100" stop="20270101180000 +0100" channel="espn4.cl">
+    <title lang="es">ESPN Compact - UEFA Champions League: PSG vs. Arsenal</title>
+  </programme>
+  <programme start="20270101180000 +0100" stop="20270101213000 +0100" channel="espn4.cl">
+    <title lang="es">Cuartos de final CFP: Cotton Bowl Classic - Iowa vs. Notre Dame</title>
+  </programme>
+  <programme start="20270101213000 +0100" stop="20270101220000 +0100" channel="espn4.cl">
+    <title lang="es">FIM Road Racing World Championship Highlights</title>
+  </programme>
+  <programme start="20270101220000 +0100" stop="20270102013000 +0100" channel="espn4.cl">
+    <title lang="es">Cuartos de final CFP: Peach Bowl - BYU vs. Georgia</title>
+  </programme>
+  <programme start="20270102013000 +0100" stop="20270102020000 +0100" channel="espn4.cl">
+    <title lang="es">FIM Road Racing World Championship Highlights</title>
+  </programme>
+  <programme start="20270102020000 +0100" stop="20270102053000 +0100" channel="espn4.cl">
+    <title lang="es">Cuartos de final CFP: Rose Bowl - Texas vs. Wake Forest</title>
+  </programme>
+  <programme start="20270102053000 +0100" stop="20270102073000 +0100" channel="espn4.cl">
+    <title lang="es">Tenis US Open 2026 - Final femenina: Aryna Sabalenka vs. Elena Rybakina</title>
   </programme>
   <programme start="20261230130000 +0100" stop="20261230140000 +0100" channel="espn4.mx">
     <title lang="es">Lo mejor de los Grand Slams (ESPN Tenis)</title>
