@@ -1,0 +1,2466 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tv generator-info-name="Guia EPG deportivos Latam (prueba)">
+  <channel id="espn.mx">
+    <display-name lang="es">ESPN MX</display-name>
+  </channel>
+  <channel id="espn2.mx">
+    <display-name lang="es">ESPN 2 MX</display-name>
+  </channel>
+  <channel id="espn3.mx">
+    <display-name lang="es">ESPN 3 MX</display-name>
+  </channel>
+  <channel id="espn4.mx">
+    <display-name lang="es">ESPN 4 MX</display-name>
+  </channel>
+  <channel id="foxsports.mx">
+    <display-name lang="es">Fox Sports MX</display-name>
+  </channel>
+  <channel id="foxsports2.mx">
+    <display-name lang="es">Fox Sports 2 MX</display-name>
+  </channel>
+  <channel id="foxsports3.mx">
+    <display-name lang="es">Fox Sports 3 MX</display-name>
+  </channel>
+  <channel id="foxsportspremium.mx">
+    <display-name lang="es">Fox Sports Premium MX</display-name>
+  </channel>
+  <channel id="espn.ar">
+    <display-name lang="es">ESPN AR</display-name>
+  </channel>
+  <channel id="espn2.ar">
+    <display-name lang="es">ESPN 2 AR</display-name>
+  </channel>
+  <channel id="espn3.ar">
+    <display-name lang="es">ESPN 3 AR</display-name>
+  </channel>
+  <channel id="espn4.ar">
+    <display-name lang="es">ESPN 4 AR</display-name>
+  </channel>
+  <channel id="espnpremium.ar">
+    <display-name lang="es">ESPN Premium AR</display-name>
+  </channel>
+  <channel id="foxsports.ar">
+    <display-name lang="es">Fox Sports AR</display-name>
+  </channel>
+  <channel id="foxsports2.ar">
+    <display-name lang="es">Fox Sports 2 AR</display-name>
+  </channel>
+  <channel id="foxsports3.ar">
+    <display-name lang="es">Fox Sports 3 AR</display-name>
+  </channel>
+  <channel id="foxsportspremium.ar">
+    <display-name lang="es">Fox Sports Premium AR</display-name>
+  </channel>
+  <channel id="tycsports.ar">
+    <display-name lang="es">TyC Sports AR</display-name>
+  </channel>
+  <channel id="tntsports.ar">
+    <display-name lang="es">TNT Sports AR</display-name>
+  </channel>
+  <channel id="dsports.ar">
+    <display-name lang="es">DSports AR</display-name>
+  </channel>
+  <channel id="espn.cl">
+    <display-name lang="es">ESPN CL</display-name>
+  </channel>
+  <channel id="espn2.cl">
+    <display-name lang="es">ESPN 2 CL</display-name>
+  </channel>
+  <channel id="espn3.cl">
+    <display-name lang="es">ESPN 3 CL</display-name>
+  </channel>
+  <channel id="espn4.cl">
+    <display-name lang="es">ESPN 4 CL</display-name>
+  </channel>
+  <channel id="espn5.cl">
+    <display-name lang="es">ESPN 5 CL</display-name>
+  </channel>
+  <channel id="espn6.cl">
+    <display-name lang="es">ESPN 6 CL</display-name>
+  </channel>
+  <channel id="espn7.cl">
+    <display-name lang="es">ESPN 7 CL</display-name>
+  </channel>
+  <channel id="espnpremium.cl">
+    <display-name lang="es">ESPN Premium CL</display-name>
+  </channel>
+  <channel id="tntsports.cl">
+    <display-name lang="es">TNT Sports CL</display-name>
+  </channel>
+  <channel id="dsports.cl">
+    <display-name lang="es">DSports CL</display-name>
+  </channel>
+  <programme start="20261230060000 +0100" stop="20261230063000 +0100" channel="espn.ar">
+    <title lang="es">SportsCenter - Especial Fórmula 1</title>
+  </programme>
+  <programme start="20261230063000 +0100" stop="20261230070000 +0100" channel="espn.ar">
+    <title lang="es">SportsCenter - Non Top Ten 2026</title>
+  </programme>
+  <programme start="20261230070000 +0100" stop="20261230073000 +0100" channel="espn.ar">
+    <title lang="es">F Táctico - PSG bicampeón en la UCL</title>
+  </programme>
+  <programme start="20261230073000 +0100" stop="20261230080000 +0100" channel="espn.ar">
+    <title lang="es">F Táctico - Los campeones de las grandes ligas</title>
+  </programme>
+  <programme start="20261230080000 +0100" stop="20261230090000 +0100" channel="espn.ar">
+    <title lang="es">Soccer ESPN Mundial - Los 8vos. y los 4tos. de final</title>
+  </programme>
+  <programme start="20261230090000 +0100" stop="20261230093000 +0100" channel="espn.ar">
+    <title lang="es">SportsCenter Shorts - Felipe Melo</title>
+  </programme>
+  <programme start="20261230093000 +0100" stop="20261230100000 +0100" channel="espn.ar">
+    <title lang="es">SportsCenter Shorts - Leandro Fernández</title>
+  </programme>
+  <programme start="20261230100000 +0100" stop="20261230110000 +0100" channel="espn.ar">
+    <title lang="es">Especiales LPF 2026: Los mejores partidos, parte 1</title>
+  </programme>
+  <programme start="20261230110000 +0100" stop="20261230120000 +0100" channel="espn.ar">
+    <title lang="es">El show de la CONMEBOL - Sudamericana 2024, octavos</title>
+  </programme>
+  <programme start="20261230120000 +0100" stop="20261230130000 +0100" channel="espn.ar">
+    <title lang="es">Soccer ESPN Mundial - Los 8vos. y los 4tos. de final</title>
+  </programme>
+  <programme start="20261230130000 +0100" stop="20261230140000 +0100" channel="espn.ar">
+    <title lang="es">Especiales LPF 2026: Los mejores partidos</title>
+  </programme>
+  <programme start="20261230140000 +0100" stop="20261230143000 +0100" channel="espn.ar">
+    <title lang="es">F Táctico - Argentina en el Mundial</title>
+  </programme>
+  <programme start="20261230143000 +0100" stop="20261230150000 +0100" channel="espn.ar">
+    <title lang="es">F Táctico - El camino de Boca en la Sudamericana</title>
+  </programme>
+  <programme start="20261230150000 +0100" stop="20261230153000 +0100" channel="espn.ar">
+    <title lang="es">SportsCenter Shorts - Felipe Melo</title>
+  </programme>
+  <programme start="20261230153000 +0100" stop="20261230160000 +0100" channel="espn.ar">
+    <title lang="es">SportsCenter Shorts - Leandro Fernández</title>
+  </programme>
+  <programme start="20261230160000 +0100" stop="20261230170000 +0100" channel="espn.ar">
+    <title lang="es">SportsCenter</title>
+  </programme>
+  <programme start="20261230170000 +0100" stop="20261230180000 +0100" channel="espn.ar">
+    <title lang="es">Especiales LPF 2026: Los Clásicos</title>
+  </programme>
+  <programme start="20261230180000 +0100" stop="20261230183000 +0100" channel="espn.ar">
+    <title lang="es">F Táctico - Argentina en el Mundial</title>
+  </programme>
+  <programme start="20261230183000 +0100" stop="20261230190000 +0100" channel="espn.ar">
+    <title lang="es">El Show de la CONMEBOL Sudamericana - Boca Juniors, campeón</title>
+  </programme>
+  <programme start="20261230190000 +0100" stop="20261230210000 +0100" channel="espn.ar">
+    <title lang="es">SportsCenter</title>
+  </programme>
+  <programme start="20261230210000 +0100" stop="20261230231000 +0100" channel="espn.ar">
+    <title lang="es">Aston Villa vs. Liverpool - Premier League</title>
+  </programme>
+  <programme start="20261230231000 +0100" stop="20261231000000 +0100" channel="espn.ar">
+    <title lang="es">SportsCenter</title>
+  </programme>
+  <programme start="20261231000000 +0100" stop="20261231010000 +0100" channel="espn.ar">
+    <title lang="es">Especiales LPF 2026: Los mejores partidos</title>
+  </programme>
+  <programme start="20261231010000 +0100" stop="20261231020000 +0100" channel="espn.ar">
+    <title lang="es">El Show de la CONMEBOL Sudamericana - Semifinales y final</title>
+  </programme>
+  <programme start="20261231020000 +0100" stop="20261231030000 +0100" channel="espn.ar">
+    <title lang="es">Soccer ESPN Mundial - Las semifinales y la Final</title>
+  </programme>
+  <programme start="20261231030000 +0100" stop="20261231040000 +0100" channel="espn.ar">
+    <title lang="es">River Plate vs. Belgrano - Primera División</title>
+  </programme>
+  <programme start="20261231040000 +0100" stop="20261231043000 +0100" channel="espn.ar">
+    <title lang="es">F Táctico - Especial Ariel Holan</title>
+  </programme>
+  <programme start="20261231043000 +0100" stop="20261231050000 +0100" channel="espn.ar">
+    <title lang="es">SportsCenter - Non Top Ten 2026</title>
+  </programme>
+  <programme start="20261231050000 +0100" stop="20261231053000 +0100" channel="espn.ar">
+    <title lang="es">SportsCenter Shorts - Felipe Melo</title>
+  </programme>
+  <programme start="20261231053000 +0100" stop="20261231060000 +0100" channel="espn.ar">
+    <title lang="es">SportsCenter Shorts - Leandro Fernández</title>
+  </programme>
+  <programme start="20261231060000 +0100" stop="20261231070000 +0100" channel="espn.ar">
+    <title lang="es">SportsCenter - A 10 años de Argentina campeón</title>
+  </programme>
+  <programme start="20261231070000 +0100" stop="20261231073000 +0100" channel="espn.ar">
+    <title lang="es">F Táctico - Los campeones de las grandes ligas</title>
+  </programme>
+  <programme start="20261231073000 +0100" stop="20261231080000 +0100" channel="espn.ar">
+    <title lang="es">F Táctico - Argentina en el Mundial</title>
+  </programme>
+  <programme start="20261231080000 +0100" stop="20261231090000 +0100" channel="espn.ar">
+    <title lang="es">Soccer ESPN Mundial - Las semifinales y la Final</title>
+  </programme>
+  <programme start="20261231090000 +0100" stop="20261231093000 +0100" channel="espn.ar">
+    <title lang="es">SportsCenter Shorts - Emmanuel Gigliotti</title>
+  </programme>
+  <programme start="20261231093000 +0100" stop="20261231100000 +0100" channel="espn.ar">
+    <title lang="es">SportsCenter Shorts - Gabriel Hauche / Lolo Miranda</title>
+  </programme>
+  <programme start="20261231100000 +0100" stop="20261231110000 +0100" channel="espn.ar">
+    <title lang="es">Especiales LPF 2026: Los mejores partidos</title>
+  </programme>
+  <programme start="20261231110000 +0100" stop="20261231120000 +0100" channel="espn.ar">
+    <title lang="es">El Show de la CONMEBOL Sudamericana - Semifinales y final</title>
+  </programme>
+  <programme start="20261231120000 +0100" stop="20261231130000 +0100" channel="espn.ar">
+    <title lang="es">Soccer ESPN Mundial - Las semifinales y la Final</title>
+  </programme>
+  <programme start="20261231130000 +0100" stop="20261231140000 +0100" channel="espn.ar">
+    <title lang="es">River Plate vs. Belgrano</title>
+  </programme>
+  <programme start="20261231140000 +0100" stop="20261231143000 +0100" channel="espn.ar">
+    <title lang="es">F Táctico - Especial Ariel Holan</title>
+  </programme>
+  <programme start="20261231143000 +0100" stop="20261231150000 +0100" channel="espn.ar">
+    <title lang="es">F Táctico - Los campeones de las grandes ligas</title>
+  </programme>
+  <programme start="20261231150000 +0100" stop="20261231160000 +0100" channel="espn.ar">
+    <title lang="es">El Show de la Copa Libertadores - Octavos de final</title>
+  </programme>
+  <programme start="20261231160000 +0100" stop="20261231170000 +0100" channel="espn.ar">
+    <title lang="es">El Show de la Copa Libertadores - Semifinales y final</title>
+  </programme>
+  <programme start="20261231170000 +0100" stop="20261231180000 +0100" channel="espn.ar">
+    <title lang="es">El Show de la Copa Libertadores - Cuartos de final</title>
+  </programme>
+  <programme start="20261231180000 +0100" stop="20261231190000 +0100" channel="espn.ar">
+    <title lang="es">El Show de la CONMEBOL Sudamericana - Octavos de final</title>
+  </programme>
+  <programme start="20261231190000 +0100" stop="20261231200000 +0100" channel="espn.ar">
+    <title lang="es">El show de la CONMEBOL - Sudamericana 2024, octavos</title>
+  </programme>
+  <programme start="20261231200000 +0100" stop="20261231210000 +0100" channel="espn.ar">
+    <title lang="es">El Show de la CONMEBOL Sudamericana - Semifinales y final</title>
+  </programme>
+  <programme start="20261231210000 +0100" stop="20261231213000 +0100" channel="espn.ar">
+    <title lang="es">El Show de la CONMEBOL Sudamericana - Boca Juniors, campeón</title>
+  </programme>
+  <programme start="20261231213000 +0100" stop="20261231223000 +0100" channel="espn.ar">
+    <title lang="es">Soccer ESPN Mundial - Los 16vos. de final</title>
+  </programme>
+  <programme start="20261231223000 +0100" stop="20261231233000 +0100" channel="espn.ar">
+    <title lang="es">Soccer ESPN Mundial - Los 8vos. y los 4tos. de final</title>
+  </programme>
+  <programme start="20261231233000 +0100" stop="20270101003000 +0100" channel="espn.ar">
+    <title lang="es">Soccer ESPN Mundial - Las semifinales y la Final</title>
+  </programme>
+  <programme start="20270101003000 +0100" stop="20270101013000 +0100" channel="espn.ar">
+    <title lang="es">Especiales LPF 2026: Los Clásicos</title>
+  </programme>
+  <programme start="20270101013000 +0100" stop="20270101023000 +0100" channel="espn.ar">
+    <title lang="es">Especiales LPF 2026: Los mejores partidos, parte 1</title>
+  </programme>
+  <programme start="20270101023000 +0100" stop="20270101033000 +0100" channel="espn.ar">
+    <title lang="es">Especiales LPF 2026: Los mejores partidos</title>
+  </programme>
+  <programme start="20270101033000 +0100" stop="20270101040000 +0100" channel="espn.ar">
+    <title lang="es">El Show de la CONMEBOL Sudamericana - Boca Juniors, campeón</title>
+  </programme>
+  <programme start="20270101040000 +0100" stop="20270101060000 +0100" channel="espn.ar">
+    <title lang="es">SportsCenter - Golazos 2026, parte 5</title>
+  </programme>
+  <programme start="20270101060000 +0100" stop="20270101080000 +0100" channel="espn.ar">
+    <title lang="es">SportsCenter - Golazos 2026, parte 6</title>
+  </programme>
+  <programme start="20270101080000 +0100" stop="20270101100000 +0100" channel="espn.ar">
+    <title lang="es">SportsCenter - Golazos 2026, parte 1</title>
+  </programme>
+  <programme start="20270101100000 +0100" stop="20270101120000 +0100" channel="espn.ar">
+    <title lang="es">SportsCenter - Golazos 2026, parte 2</title>
+  </programme>
+  <programme start="20270101120000 +0100" stop="20270101140000 +0100" channel="espn.ar">
+    <title lang="es">SportsCenter - Golazos 2026, parte 3</title>
+  </programme>
+  <programme start="20270101140000 +0100" stop="20270101155800 +0100" channel="espn.ar">
+    <title lang="es">SportsCenter - Golazos 2026, parte 4</title>
+  </programme>
+  <programme start="20270101155800 +0100" stop="20270101162700 +0100" channel="espn.ar">
+    <title lang="es">El Show de la CONMEBOL Sudamericana - Boca Juniors, campeón</title>
+  </programme>
+  <programme start="20270101162700 +0100" stop="20270101165800 +0100" channel="espn.ar">
+    <title lang="es">F Táctico - El camino de Boca en la Sudamericana</title>
+  </programme>
+  <programme start="20270101165800 +0100" stop="20270101175700 +0100" channel="espn.ar">
+    <title lang="es">El Show de la CONMEBOL Sudamericana - Octavos de final</title>
+  </programme>
+  <programme start="20270101175700 +0100" stop="20270101185600 +0100" channel="espn.ar">
+    <title lang="es">El show de la CONMEBOL - Sudamericana 2024, octavos</title>
+  </programme>
+  <programme start="20270101185600 +0100" stop="20270101195500 +0100" channel="espn.ar">
+    <title lang="es">El Show de la CONMEBOL Sudamericana - Semifinales y final</title>
+  </programme>
+  <programme start="20270101195500 +0100" stop="20270101205000 +0100" channel="espn.ar">
+    <title lang="es">Goles de la Premier League</title>
+  </programme>
+  <programme start="20270101205000 +0100" stop="20270101230000 +0100" channel="espn.ar">
+    <title lang="es">Leeds United vs. Everton - Premier League</title>
+  </programme>
+  <programme start="20270101230000 +0100" stop="20270101233000 +0100" channel="espn.ar">
+    <title lang="es">El Show de la CONMEBOL Sudamericana - Boca Juniors, campeón</title>
+  </programme>
+  <programme start="20270101233000 +0100" stop="20270102000000 +0100" channel="espn.ar">
+    <title lang="es">SportsCenter - Non Top Ten 2026</title>
+  </programme>
+  <programme start="20270102000000 +0100" stop="20270102020000 +0100" channel="espn.ar">
+    <title lang="es">SportsCenter - Golazos 2026, parte 2</title>
+  </programme>
+  <programme start="20270102020000 +0100" stop="20270102040000 +0100" channel="espn.ar">
+    <title lang="es">SportsCenter - Golazos 2026, parte 3</title>
+  </programme>
+  <programme start="20261230040000 +0100" stop="20261230110000 +0100" channel="espn.cl">
+    <title lang="es">SportsCenter</title>
+  </programme>
+  <programme start="20261230110000 +0100" stop="20261230120000 +0100" channel="espn.cl">
+    <title lang="es">ESPN F360</title>
+  </programme>
+  <programme start="20261230120000 +0100" stop="20261230130000 +0100" channel="espn.cl">
+    <title lang="es">ESPN F Show</title>
+  </programme>
+  <programme start="20261230130000 +0100" stop="20261230140000 +0100" channel="espn.cl">
+    <title lang="es">ESPN F90</title>
+  </programme>
+  <programme start="20261230140000 +0100" stop="20261230170000 +0100" channel="espn.cl">
+    <title lang="es">SportsCenter</title>
+  </programme>
+  <programme start="20261230170000 +0100" stop="20261230180000 +0100" channel="espn.cl">
+    <title lang="es">El Show de la CONMEBOL Sudamericana</title>
+  </programme>
+  <programme start="20261230180000 +0100" stop="20261230190000 +0100" channel="espn.cl">
+    <title lang="es">El show de la CONMEBOL</title>
+  </programme>
+  <programme start="20261230190000 +0100" stop="20261230210000 +0100" channel="espn.cl">
+    <title lang="es">SportsCenter</title>
+  </programme>
+  <programme start="20261230210000 +0100" stop="20261230231000 +0100" channel="espn.cl">
+    <title lang="es">Aston Villa vs. Liverpool</title>
+  </programme>
+  <programme start="20261230231000 +0100" stop="20261231000000 +0100" channel="espn.cl">
+    <title lang="es">SportsCenter</title>
+  </programme>
+  <programme start="20261231000000 +0100" stop="20261231010000 +0100" channel="espn.cl">
+    <title lang="es">ESPN F360</title>
+  </programme>
+  <programme start="20261231010000 +0100" stop="20261231020000 +0100" channel="espn.cl">
+    <title lang="es">ESPN F90</title>
+  </programme>
+  <programme start="20261231020000 +0100" stop="20261231030000 +0100" channel="espn.cl">
+    <title lang="es">ESPN F Show</title>
+  </programme>
+  <programme start="20261231030000 +0100" stop="20261231040000 +0100" channel="espn.cl">
+    <title lang="es">SportsCenter</title>
+  </programme>
+  <programme start="20261231040000 +0100" stop="20261231050000 +0100" channel="espn.cl">
+    <title lang="es">SportsCenter</title>
+  </programme>
+  <programme start="20261231050000 +0100" stop="20261231060000 +0100" channel="espn.cl">
+    <title lang="es">El Show de la Copa Libertadores</title>
+  </programme>
+  <programme start="20261231060000 +0100" stop="20261231080000 +0100" channel="espn.cl">
+    <title lang="es">Aston Villa vs. Liverpool</title>
+  </programme>
+  <programme start="20261231080000 +0100" stop="20261231100000 +0100" channel="espn.cl">
+    <title lang="es">SportsCenter</title>
+  </programme>
+  <programme start="20261231100000 +0100" stop="20261231120000 +0100" channel="espn.cl">
+    <title lang="es">Soccer ESPN Mundial</title>
+  </programme>
+  <programme start="20261231120000 +0100" stop="20261231130000 +0100" channel="espn.cl">
+    <title lang="es">ESPN F360</title>
+  </programme>
+  <programme start="20261231130000 +0100" stop="20261231140000 +0100" channel="espn.cl">
+    <title lang="es">ESPN F Show</title>
+  </programme>
+  <programme start="20261231140000 +0100" stop="20261231150000 +0100" channel="espn.cl">
+    <title lang="es">ESPN F90</title>
+  </programme>
+  <programme start="20261231150000 +0100" stop="20261231160000 +0100" channel="espn.cl">
+    <title lang="es">SportsCenter</title>
+  </programme>
+  <programme start="20261231160000 +0100" stop="20261231170000 +0100" channel="espn.cl">
+    <title lang="es">ESPN F360</title>
+  </programme>
+  <programme start="20261231170000 +0100" stop="20261231180000 +0100" channel="espn.cl">
+    <title lang="es">ESPN F90</title>
+  </programme>
+  <programme start="20261231180000 +0100" stop="20261231190000 +0100" channel="espn.cl">
+    <title lang="es">ESPN F Show</title>
+  </programme>
+  <programme start="20261231190000 +0100" stop="20261231200000 +0100" channel="espn.cl">
+    <title lang="es">El Show de la CONMEBOL Sudamericana</title>
+  </programme>
+  <programme start="20261231200000 +0100" stop="20261231210000 +0100" channel="espn.cl">
+    <title lang="es">El show de la CONMEBOL</title>
+  </programme>
+  <programme start="20261231210000 +0100" stop="20261231220000 +0100" channel="espn.cl">
+    <title lang="es">El Show de la CONMEBOL Sudamericana</title>
+  </programme>
+  <programme start="20261231220000 +0100" stop="20270101000000 +0100" channel="espn.cl">
+    <title lang="es">ESPN F360</title>
+  </programme>
+  <programme start="20270101000000 +0100" stop="20270101013000 +0100" channel="espn.cl">
+    <title lang="es">ESPN F90</title>
+  </programme>
+  <programme start="20270101013000 +0100" stop="20270101030000 +0100" channel="espn.cl">
+    <title lang="es">ESPN F Show</title>
+  </programme>
+  <programme start="20270101030000 +0100" stop="20270101040000 +0100" channel="espn.cl">
+    <title lang="es">Goles de la Premier League</title>
+  </programme>
+  <programme start="20270101040000 +0100" stop="20270101080000 +0100" channel="espn.cl">
+    <title lang="es">SportsCenter</title>
+  </programme>
+  <programme start="20270101080000 +0100" stop="20270101090000 +0100" channel="espn.cl">
+    <title lang="es">Goles de la Premier League</title>
+  </programme>
+  <programme start="20270101090000 +0100" stop="20270101110000 +0100" channel="espn.cl">
+    <title lang="es">ESPN F360</title>
+  </programme>
+  <programme start="20270101110000 +0100" stop="20270101123000 +0100" channel="espn.cl">
+    <title lang="es">ESPN F Show</title>
+  </programme>
+  <programme start="20270101123000 +0100" stop="20270101140000 +0100" channel="espn.cl">
+    <title lang="es">ESPN F90</title>
+  </programme>
+  <programme start="20270101140000 +0100" stop="20270101160000 +0100" channel="espn.cl">
+    <title lang="es">SportsCenter</title>
+  </programme>
+  <programme start="20270101160000 +0100" stop="20270101175500 +0100" channel="espn.cl">
+    <title lang="es">ESPN F360</title>
+  </programme>
+  <programme start="20270101175500 +0100" stop="20270101192300 +0100" channel="espn.cl">
+    <title lang="es">ESPN F90</title>
+  </programme>
+  <programme start="20270101192300 +0100" stop="20270101205000 +0100" channel="espn.cl">
+    <title lang="es">ESPN F Show</title>
+  </programme>
+  <programme start="20270101205000 +0100" stop="20270101230000 +0100" channel="espn.cl">
+    <title lang="es">Leeds United vs. Everton</title>
+  </programme>
+  <programme start="20270101230000 +0100" stop="20270102000000 +0100" channel="espn.cl">
+    <title lang="es">ESPN F360</title>
+  </programme>
+  <programme start="20270102000000 +0100" stop="20270102010000 +0100" channel="espn.cl">
+    <title lang="es">ESPN F90</title>
+  </programme>
+  <programme start="20270102010000 +0100" stop="20270102020000 +0100" channel="espn.cl">
+    <title lang="es">ESPN F Show</title>
+  </programme>
+  <programme start="20270102020000 +0100" stop="20270102023000 +0100" channel="espn.cl">
+    <title lang="es">SportsCenter</title>
+  </programme>
+  <programme start="20270102023000 +0100" stop="20270102030000 +0100" channel="espn.cl">
+    <title lang="es">SportsCenter Anuario Not Top Ten</title>
+  </programme>
+  <programme start="20270102030000 +0100" stop="20270102040000 +0100" channel="espn.cl">
+    <title lang="es">SportsCenter</title>
+  </programme>
+  <programme start="20261230130000 +0100" stop="20261230140000 +0100" channel="espn.mx">
+    <title lang="es">La Máquina: Huiqui ¿el camino hacia una dinastía? (Fútbol picante)</title>
+  </programme>
+  <programme start="20261230140000 +0100" stop="20261230160000 +0100" channel="espn.mx">
+    <title lang="es">Oklahoma State vs. Clemson</title>
+  </programme>
+  <programme start="20261230160000 +0100" stop="20261230180000 +0100" channel="espn.mx">
+    <title lang="es">Southampton vs. West Ham Utd.</title>
+  </programme>
+  <programme start="20261230180000 +0100" stop="20261230190000 +0100" channel="espn.mx">
+    <title lang="es">El rebaño de Milito en 2026</title>
+  </programme>
+  <programme start="20261230190000 +0100" stop="20261230200000 +0100" channel="espn.mx">
+    <title lang="es">México: Selección Mexicana, ¿de ilusión a dudas? (Equipo F)</title>
+  </programme>
+  <programme start="20261230200000 +0100" stop="20261230210000 +0100" channel="espn.mx">
+    <title lang="es">Enfocados en la pasión tricolor</title>
+  </programme>
+  <programme start="20261230210000 +0100" stop="20261230220000 +0100" channel="espn.mx">
+    <title lang="es">México, el año del rebaño y de los Pumitas</title>
+  </programme>
+  <programme start="20261230220000 +0100" stop="20261231000000 +0100" channel="espn.mx">
+    <title lang="es">Houston vs. Oregon</title>
+  </programme>
+  <programme start="20261231000000 +0100" stop="20261231003000 +0100" channel="espn.mx">
+    <title lang="es">EFL Highlights</title>
+  </programme>
+  <programme start="20261231003000 +0100" stop="20261231010000 +0100" channel="espn.mx">
+    <title lang="es">NBA esta noche</title>
+  </programme>
+  <programme start="20261231010000 +0100" stop="20261231033000 +0100" channel="espn.mx">
+    <title lang="es">Philadelphia 76ers vs. Phoenix Suns</title>
+  </programme>
+  <programme start="20261231033000 +0100" stop="20261231040000 +0100" channel="espn.mx">
+    <title lang="es">México, el año del rebaño y de los Pumitas</title>
+  </programme>
+  <programme start="20261231040000 +0100" stop="20261231050000 +0100" channel="espn.mx">
+    <title lang="es">Chivas: De vuelta a la gloria</title>
+  </programme>
+  <programme start="20261231050000 +0100" stop="20261231060000 +0100" channel="espn.mx">
+    <title lang="es">Chivas: De vuelta a la gloria</title>
+  </programme>
+  <programme start="20261231060000 +0100" stop="20261231070000 +0100" channel="espn.mx">
+    <title lang="es">Chivas: De vuelta a la gloria</title>
+  </programme>
+  <programme start="20261231070000 +0100" stop="20261231080000 +0100" channel="espn.mx">
+    <title lang="es">SportsCenter</title>
+  </programme>
+  <programme start="20261231080000 +0100" stop="20261231090000 +0100" channel="espn.mx">
+    <title lang="es">Chivas: De vuelta a la gloria</title>
+  </programme>
+  <programme start="20261231090000 +0100" stop="20261231110000 +0100" channel="espn.mx">
+    <title lang="es">Ronda final, Medinah Country Club (PGA Tour - Presidents Cup)</title>
+  </programme>
+  <programme start="20261231110000 +0100" stop="20261231120000 +0100" channel="espn.mx">
+    <title lang="es">SportsCenter</title>
+  </programme>
+  <programme start="20261231120000 +0100" stop="20261231130000 +0100" channel="espn.mx">
+    <title lang="es">SportsCenter</title>
+  </programme>
+  <programme start="20261231130000 +0100" stop="20261231140000 +0100" channel="espn.mx">
+    <title lang="es">The PLAYERS Championship Official Film</title>
+  </programme>
+  <programme start="20261231140000 +0100" stop="20261231160000 +0100" channel="espn.mx">
+    <title lang="es">Miami vs. Utah</title>
+  </programme>
+  <programme start="20261231160000 +0100" stop="20261231180000 +0100" channel="espn.mx">
+    <title lang="es">Atl. La Paz vs. Atl. Morelia</title>
+  </programme>
+  <programme start="20261231180000 +0100" stop="20261231190000 +0100" channel="espn.mx">
+    <title lang="es">Rafa, nuevo comandante en la selección mexicana</title>
+  </programme>
+  <programme start="20261231190000 +0100" stop="20261231200000 +0100" channel="espn.mx">
+    <title lang="es">México, el balance de los 4 grandes</title>
+  </programme>
+  <programme start="20261231200000 +0100" stop="20261231210000 +0100" channel="espn.mx">
+    <title lang="es">Enfocados en las leyendas</title>
+  </programme>
+  <programme start="20261231210000 +0100" stop="20261231220000 +0100" channel="espn.mx">
+    <title lang="es">Selección mexicana: del Vasco a Rafa</title>
+  </programme>
+  <programme start="20261231220000 +0100" stop="20261231230000 +0100" channel="espn.mx">
+    <title lang="es">SportsCenter</title>
+  </programme>
+  <programme start="20261231230000 +0100" stop="20270101000000 +0100" channel="espn.mx">
+    <title lang="es">NFL Live</title>
+  </programme>
+  <programme start="20270101000000 +0100" stop="20270101030000 +0100" channel="espn.mx">
+    <title lang="es">David Benavidez vs. Michal Cieslak</title>
+  </programme>
+  <programme start="20270101030000 +0100" stop="20270101040000 +0100" channel="espn.mx">
+    <title lang="es">Selección mexicana: del Vasco a Rafa</title>
+  </programme>
+  <programme start="20270101040000 +0100" stop="20270101050000 +0100" channel="espn.mx">
+    <title lang="es">SportsCenter</title>
+  </programme>
+  <programme start="20270101050000 +0100" stop="20270101060000 +0100" channel="espn.mx">
+    <title lang="es">América: de Jardine a Almada</title>
+  </programme>
+  <programme start="20270101060000 +0100" stop="20270101070000 +0100" channel="espn.mx">
+    <title lang="es">América: de Jardine a Almada</title>
+  </programme>
+  <programme start="20270101070000 +0100" stop="20270101080000 +0100" channel="espn.mx">
+    <title lang="es">Top 100 jugadas del año</title>
+  </programme>
+  <programme start="20270101080000 +0100" stop="20270101090000 +0100" channel="espn.mx">
+    <title lang="es">América: de Jardine a Almada</title>
+  </programme>
+  <programme start="20270101090000 +0100" stop="20270101110000 +0100" channel="espn.mx">
+    <title lang="es">Carlos Alcaraz vs. Novak Djokovic</title>
+  </programme>
+  <programme start="20270101110000 +0100" stop="20270101120000 +0100" channel="espn.mx">
+    <title lang="es">Top 100 jugadas del año</title>
+  </programme>
+  <programme start="20270101120000 +0100" stop="20270101130000 +0100" channel="espn.mx">
+    <title lang="es">Top 100 jugadas del año</title>
+  </programme>
+  <programme start="20261230040000 +0100" stop="20261230050000 +0100" channel="espn2.ar">
+    <title lang="es">El Show de la Copa Libertadores - Fase de grupos</title>
+  </programme>
+  <programme start="20261230050000 +0100" stop="20261230060000 +0100" channel="espn2.ar">
+    <title lang="es">El show de la CONMEBOL - Sudamericana 2024, zona grupos</title>
+  </programme>
+  <programme start="20261230060000 +0100" stop="20261230070000 +0100" channel="espn2.ar">
+    <title lang="es">Soccer ESPN Mundial - Fase de grupos E, F, G y H</title>
+  </programme>
+  <programme start="20261230070000 +0100" stop="20261230080000 +0100" channel="espn2.ar">
+    <title lang="es">Especiales LPF 2026: Los Clásicos</title>
+  </programme>
+  <programme start="20261230080000 +0100" stop="20261230100000 +0100" channel="espn2.ar">
+    <title lang="es">Everton vs. Manchester City - Premier League</title>
+  </programme>
+  <programme start="20261230100000 +0100" stop="20261230103000 +0100" channel="espn2.ar">
+    <title lang="es">F Táctico - Argentina en el Mundial</title>
+  </programme>
+  <programme start="20261230103000 +0100" stop="20261230110000 +0100" channel="espn2.ar">
+    <title lang="es">F Táctico - El camino de Boca en la Sudamericana</title>
+  </programme>
+  <programme start="20261230110000 +0100" stop="20261230115000 +0100" channel="espn2.ar">
+    <title lang="es">Equipo Scrum</title>
+  </programme>
+  <programme start="20261230115000 +0100" stop="20261230125000 +0100" channel="espn2.ar">
+    <title lang="es">Scrum - Días de gloria: Newman campeón 2026</title>
+  </programme>
+  <programme start="20261230125000 +0100" stop="20261230132000 +0100" channel="espn2.ar">
+    <title lang="es">Tour de France Highlights</title>
+  </programme>
+  <programme start="20261230132000 +0100" stop="20261230135000 +0100" channel="espn2.ar">
+    <title lang="es">Vuelta a España</title>
+  </programme>
+  <programme start="20261230135000 +0100" stop="20261230145000 +0100" channel="espn2.ar">
+    <title lang="es">El Show de la F1</title>
+  </programme>
+  <programme start="20261230145000 +0100" stop="20261230155000 +0100" channel="espn2.ar">
+    <title lang="es">Especiales LPF 2026: Los mejores partidos, parte 1</title>
+  </programme>
+  <programme start="20261230155000 +0100" stop="20261230165000 +0100" channel="espn2.ar">
+    <title lang="es">El show de la CONMEBOL - Sudamericana 2024, octavos</title>
+  </programme>
+  <programme start="20261230165000 +0100" stop="20261230172000 +0100" channel="espn2.ar">
+    <title lang="es">SportsCenter - Especial Fórmula 1</title>
+  </programme>
+  <programme start="20261230172000 +0100" stop="20261230182000 +0100" channel="espn2.ar">
+    <title lang="es">SportsCenter - A 10 años de Argentina campeón</title>
+  </programme>
+  <programme start="20261230182000 +0100" stop="20261230192000 +0100" channel="espn2.ar">
+    <title lang="es">ESPN Knockout - Lo mejor del año</title>
+  </programme>
+  <programme start="20261230192000 +0100" stop="20261230202000 +0100" channel="espn2.ar">
+    <title lang="es">ESPN Tenis - Lo mejor de los Grand Slams</title>
+  </programme>
+  <programme start="20261230202000 +0100" stop="20261230223000 +0100" channel="espn2.ar">
+    <title lang="es">Newcastle United vs. Nottingham Forest - Premier League</title>
+  </programme>
+  <programme start="20261230223000 +0100" stop="20261231003000 +0100" channel="espn2.ar">
+    <title lang="es">Tottenham vs. Brighton - Premier League</title>
+  </programme>
+  <programme start="20261231003000 +0100" stop="20261231010000 +0100" channel="espn2.ar">
+    <title lang="es">NBA esta noche - Detroit Pistons vs. New Orleans Pelicans</title>
+  </programme>
+  <programme start="20261231010000 +0100" stop="20261231030000 +0100" channel="espn2.ar">
+    <title lang="es">Aston Villa vs. Liverpool - Premier League</title>
+  </programme>
+  <programme start="20261231030000 +0100" stop="20261231040000 +0100" channel="espn2.ar">
+    <title lang="es">Newcastle United vs. Nottingham Forest - Premier League</title>
+  </programme>
+  <programme start="20261231040000 +0100" stop="20261231050000 +0100" channel="espn2.ar">
+    <title lang="es">Newcastle United vs. Nottingham Forest (continuación)</title>
+  </programme>
+  <programme start="20261231050000 +0100" stop="20261231060000 +0100" channel="espn2.ar">
+    <title lang="es">El Show de la CONMEBOL Sudamericana - Octavos de final</title>
+  </programme>
+  <programme start="20261231060000 +0100" stop="20261231070000 +0100" channel="espn2.ar">
+    <title lang="es">Soccer ESPN Mundial - Los 16vos. de final</title>
+  </programme>
+  <programme start="20261231070000 +0100" stop="20261231080000 +0100" channel="espn2.ar">
+    <title lang="es">Especiales LPF 2026: Los mejores partidos, parte 1</title>
+  </programme>
+  <programme start="20261231080000 +0100" stop="20261231100000 +0100" channel="espn2.ar">
+    <title lang="es">Fulham vs. Arsenal - Premier League</title>
+  </programme>
+  <programme start="20261231100000 +0100" stop="20261231103000 +0100" channel="espn2.ar">
+    <title lang="es">F Táctico - Especial Ariel Holan</title>
+  </programme>
+  <programme start="20261231103000 +0100" stop="20261231110000 +0100" channel="espn2.ar">
+    <title lang="es">F Táctico - Los campeones de las grandes ligas</title>
+  </programme>
+  <programme start="20261231110000 +0100" stop="20261231120000 +0100" channel="espn2.ar">
+    <title lang="es">El Show de la F1</title>
+  </programme>
+  <programme start="20261231120000 +0100" stop="20261231130000 +0100" channel="espn2.ar">
+    <title lang="es">ESPN Tenis - Las 50 mejores jugadas de 2026</title>
+  </programme>
+  <programme start="20261231130000 +0100" stop="20261231140000 +0100" channel="espn2.ar">
+    <title lang="es">ESPN Tenis - Lo mejor de los M1000</title>
+  </programme>
+  <programme start="20261231140000 +0100" stop="20261231160000 +0100" channel="espn2.ar">
+    <title lang="es">SportsCenter - Golazos 2026, parte 1</title>
+  </programme>
+  <programme start="20261231160000 +0100" stop="20261231180000 +0100" channel="espn2.ar">
+    <title lang="es">SportsCenter - Golazos 2026, parte 2</title>
+  </programme>
+  <programme start="20261231180000 +0100" stop="20261231200000 +0100" channel="espn2.ar">
+    <title lang="es">SportsCenter - Golazos 2026, parte 3</title>
+  </programme>
+  <programme start="20261231200000 +0100" stop="20261231220000 +0100" channel="espn2.ar">
+    <title lang="es">SportsCenter - Golazos 2026, parte 4</title>
+  </programme>
+  <programme start="20261231220000 +0100" stop="20270101000000 +0100" channel="espn2.ar">
+    <title lang="es">SportsCenter - Golazos 2026, parte 5</title>
+  </programme>
+  <programme start="20270101000000 +0100" stop="20270101020000 +0100" channel="espn2.ar">
+    <title lang="es">SportsCenter - Golazos 2026, parte 6</title>
+  </programme>
+  <programme start="20270101020000 +0100" stop="20270101040000 +0100" channel="espn2.ar">
+    <title lang="es">SportsCenter - Golazos 2026, parte 1</title>
+  </programme>
+  <programme start="20270101040000 +0100" stop="20270101050000 +0100" channel="espn2.ar">
+    <title lang="es">El Show de la Copa Libertadores - Octavos de final</title>
+  </programme>
+  <programme start="20270101050000 +0100" stop="20270101060000 +0100" channel="espn2.ar">
+    <title lang="es">El show de la CONMEBOL - Sudamericana 2024, octavos</title>
+  </programme>
+  <programme start="20270101060000 +0100" stop="20270101070000 +0100" channel="espn2.ar">
+    <title lang="es">Soccer ESPN Mundial - Los 8vos. y los 4tos. de final</title>
+  </programme>
+  <programme start="20270101070000 +0100" stop="20270101080000 +0100" channel="espn2.ar">
+    <title lang="es">Especiales LPF 2026: Los mejores partidos</title>
+  </programme>
+  <programme start="20270101080000 +0100" stop="20270101090000 +0100" channel="espn2.ar">
+    <title lang="es">El Show de la F1</title>
+  </programme>
+  <programme start="20270101090000 +0100" stop="20270101100000 +0100" channel="espn2.ar">
+    <title lang="es">Scrum - Días de gloria: Newman campeón 2026</title>
+  </programme>
+  <programme start="20270101100000 +0100" stop="20270101103000 +0100" channel="espn2.ar">
+    <title lang="es">F Táctico - PSG bicampeón en la UCL</title>
+  </programme>
+  <programme start="20270101103000 +0100" stop="20270101110000 +0100" channel="espn2.ar">
+    <title lang="es">F Táctico - Argentina en el Mundial</title>
+  </programme>
+  <programme start="20270101110000 +0100" stop="20270101120000 +0100" channel="espn2.ar">
+    <title lang="es">El show de la CONMEBOL - Sudamericana 2024, octavos</title>
+  </programme>
+  <programme start="20270101120000 +0100" stop="20270101130000 +0100" channel="espn2.ar">
+    <title lang="es">El Show de la CONMEBOL Sudamericana - Semifinales y final</title>
+  </programme>
+  <programme start="20270101130000 +0100" stop="20270101140000 +0100" channel="espn2.ar">
+    <title lang="es">Especiales LPF 2026: River Plate campeón del Torneo Clausura</title>
+  </programme>
+  <programme start="20270101140000 +0100" stop="20270101150000 +0100" channel="espn2.ar">
+    <title lang="es">River Plate vs. Belgrano</title>
+  </programme>
+  <programme start="20270101150000 +0100" stop="20270101160000 +0100" channel="espn2.ar">
+    <title lang="es">Especiales LPF 2026: Los mejores partidos</title>
+  </programme>
+  <programme start="20270101160000 +0100" stop="20270101180000 +0100" channel="espn2.ar">
+    <title lang="es">SportsCenter - Golazos 2026, parte 5</title>
+  </programme>
+  <programme start="20270101180000 +0100" stop="20270101200000 +0100" channel="espn2.ar">
+    <title lang="es">SportsCenter - Golazos 2026, parte 6</title>
+  </programme>
+  <programme start="20270101200000 +0100" stop="20270101210000 +0100" channel="espn2.ar">
+    <title lang="es">El Show de la F1</title>
+  </programme>
+  <programme start="20270101210000 +0100" stop="20270101230000 +0100" channel="espn2.ar">
+    <title lang="es">SportsCenter - Golazos 2026, parte 1</title>
+  </programme>
+  <programme start="20270101230000 +0100" stop="20270102000000 +0100" channel="espn2.ar">
+    <title lang="es">ESPN Tenis - Las 50 mejores jugadas de 2026</title>
+  </programme>
+  <programme start="20270102000000 +0100" stop="20270102010000 +0100" channel="espn2.ar">
+    <title lang="es">Soccer ESPN Mundial - Las semifinales y la Final</title>
+  </programme>
+  <programme start="20270102010000 +0100" stop="20270102013000 +0100" channel="espn2.ar">
+    <title lang="es">F Táctico - Los campeones de las grandes ligas</title>
+  </programme>
+  <programme start="20270102013000 +0100" stop="20270102020000 +0100" channel="espn2.ar">
+    <title lang="es">F Táctico - PSG bicampeón en la UCL</title>
+  </programme>
+  <programme start="20270102020000 +0100" stop="20270102040000 +0100" channel="espn2.ar">
+    <title lang="es">Leeds United vs. Everton - Premier League</title>
+  </programme>
+  <programme start="20261230040000 +0100" stop="20261230050000 +0100" channel="espn2.cl">
+    <title lang="es">ESPN F360</title>
+  </programme>
+  <programme start="20261230050000 +0100" stop="20261230060000 +0100" channel="espn2.cl">
+    <title lang="es">ESPN F90</title>
+  </programme>
+  <programme start="20261230060000 +0100" stop="20261230070000 +0100" channel="espn2.cl">
+    <title lang="es">ESPN F Show</title>
+  </programme>
+  <programme start="20261230070000 +0100" stop="20261230080000 +0100" channel="espn2.cl">
+    <title lang="es">SportsCenter</title>
+  </programme>
+  <programme start="20261230080000 +0100" stop="20261230100000 +0100" channel="espn2.cl">
+    <title lang="es">Everton vs. Manchester City</title>
+  </programme>
+  <programme start="20261230100000 +0100" stop="20261230110000 +0100" channel="espn2.cl">
+    <title lang="es">F Táctico</title>
+  </programme>
+  <programme start="20261230110000 +0100" stop="20261230120000 +0100" channel="espn2.cl">
+    <title lang="es">Equipo Scrum</title>
+  </programme>
+  <programme start="20261230120000 +0100" stop="20261230130000 +0100" channel="espn2.cl">
+    <title lang="es">Scrum</title>
+  </programme>
+  <programme start="20261230130000 +0100" stop="20261230133000 +0100" channel="espn2.cl">
+    <title lang="es">Tour de France Highlights</title>
+  </programme>
+  <programme start="20261230133000 +0100" stop="20261230140000 +0100" channel="espn2.cl">
+    <title lang="es">Vuelta a España</title>
+  </programme>
+  <programme start="20261230140000 +0100" stop="20261230150000 +0100" channel="espn2.cl">
+    <title lang="es">El Show de la F1</title>
+  </programme>
+  <programme start="20261230150000 +0100" stop="20261230155900 +0100" channel="espn2.cl">
+    <title lang="es">ESPN F360</title>
+  </programme>
+  <programme start="20261230155900 +0100" stop="20261230165700 +0100" channel="espn2.cl">
+    <title lang="es">ESPN F90</title>
+  </programme>
+  <programme start="20261230165700 +0100" stop="20261230175500 +0100" channel="espn2.cl">
+    <title lang="es">ESPN F Show</title>
+  </programme>
+  <programme start="20261230175500 +0100" stop="20261230182400 +0100" channel="espn2.cl">
+    <title lang="es">SportsCenter</title>
+  </programme>
+  <programme start="20261230182400 +0100" stop="20261230185300 +0100" channel="espn2.cl">
+    <title lang="es">SportsCenter Anuario Not Top Ten</title>
+  </programme>
+  <programme start="20261230185300 +0100" stop="20261230192200 +0100" channel="espn2.cl">
+    <title lang="es">F Táctico</title>
+  </programme>
+  <programme start="20261230192200 +0100" stop="20261230202000 +0100" channel="espn2.cl">
+    <title lang="es">El Show de la F1</title>
+  </programme>
+  <programme start="20261230202000 +0100" stop="20261230223000 +0100" channel="espn2.cl">
+    <title lang="es">Newcastle United vs. Nottingham Forest</title>
+  </programme>
+  <programme start="20261230223000 +0100" stop="20261230233000 +0100" channel="espn2.cl">
+    <title lang="es">El show de la CONMEBOL</title>
+  </programme>
+  <programme start="20261230233000 +0100" stop="20261231003000 +0100" channel="espn2.cl">
+    <title lang="es">El Show de la CONMEBOL Sudamericana</title>
+  </programme>
+  <programme start="20261231003000 +0100" stop="20261231010000 +0100" channel="espn2.cl">
+    <title lang="es">NBA esta noche</title>
+  </programme>
+  <programme start="20261231010000 +0100" stop="20261231020000 +0100" channel="espn2.cl">
+    <title lang="es">El Show de la F1</title>
+  </programme>
+  <programme start="20261231020000 +0100" stop="20261231040000 +0100" channel="espn2.cl">
+    <title lang="es">Crystal Palace vs. Bournemouth</title>
+  </programme>
+  <programme start="20261231040000 +0100" stop="20261231050000 +0100" channel="espn2.cl">
+    <title lang="es">ESPN F360</title>
+  </programme>
+  <programme start="20261231050000 +0100" stop="20261231060000 +0100" channel="espn2.cl">
+    <title lang="es">ESPN F90</title>
+  </programme>
+  <programme start="20261231060000 +0100" stop="20261231070000 +0100" channel="espn2.cl">
+    <title lang="es">ESPN F Show</title>
+  </programme>
+  <programme start="20261231070000 +0100" stop="20261231080000 +0100" channel="espn2.cl">
+    <title lang="es">SportsCenter</title>
+  </programme>
+  <programme start="20261231080000 +0100" stop="20261231100000 +0100" channel="espn2.cl">
+    <title lang="es">ESPN tenis</title>
+  </programme>
+  <programme start="20261231100000 +0100" stop="20261231120000 +0100" channel="espn2.cl">
+    <title lang="es">Newcastle United vs. Nottingham Forest</title>
+  </programme>
+  <programme start="20261231120000 +0100" stop="20261231140000 +0100" channel="espn2.cl">
+    <title lang="es">Aston Villa vs. Liverpool</title>
+  </programme>
+  <programme start="20261231140000 +0100" stop="20270101040000 +0100" channel="espn2.cl">
+    <title lang="es">SportsCenter</title>
+  </programme>
+  <programme start="20270101040000 +0100" stop="20270101060000 +0100" channel="espn2.cl">
+    <title lang="es">ESPN F360</title>
+  </programme>
+  <programme start="20270101060000 +0100" stop="20270101073000 +0100" channel="espn2.cl">
+    <title lang="es">ESPN F90</title>
+  </programme>
+  <programme start="20270101073000 +0100" stop="20270101090000 +0100" channel="espn2.cl">
+    <title lang="es">ESPN F Show</title>
+  </programme>
+  <programme start="20270101090000 +0100" stop="20270101100000 +0100" channel="espn2.cl">
+    <title lang="es">Goles de la Premier League</title>
+  </programme>
+  <programme start="20270101100000 +0100" stop="20270101110000 +0100" channel="espn2.cl">
+    <title lang="es">F Táctico</title>
+  </programme>
+  <programme start="20270101110000 +0100" stop="20270101120000 +0100" channel="espn2.cl">
+    <title lang="es">El show de la CONMEBOL</title>
+  </programme>
+  <programme start="20270101120000 +0100" stop="20270101130000 +0100" channel="espn2.cl">
+    <title lang="es">El Show de la CONMEBOL Sudamericana</title>
+  </programme>
+  <programme start="20270101130000 +0100" stop="20270101140000 +0100" channel="espn2.cl">
+    <title lang="es">Fútbol argentino Primera División</title>
+  </programme>
+  <programme start="20270101140000 +0100" stop="20270101150000 +0100" channel="espn2.cl">
+    <title lang="es">River Plate vs. Belgrano</title>
+  </programme>
+  <programme start="20270101150000 +0100" stop="20270101160000 +0100" channel="espn2.cl">
+    <title lang="es">FIM Road Racing World Championship Highlights</title>
+  </programme>
+  <programme start="20270101160000 +0100" stop="20270101233000 +0100" channel="espn2.cl">
+    <title lang="es">SportsCenter</title>
+  </programme>
+  <programme start="20270101233000 +0100" stop="20270102000000 +0100" channel="espn2.cl">
+    <title lang="es">SportsCenter Anuario Not Top Ten</title>
+  </programme>
+  <programme start="20270102000000 +0100" stop="20270102010000 +0100" channel="espn2.cl">
+    <title lang="es">El show de la CONMEBOL</title>
+  </programme>
+  <programme start="20270102010000 +0100" stop="20270102020000 +0100" channel="espn2.cl">
+    <title lang="es">El Show de la CONMEBOL Sudamericana</title>
+  </programme>
+  <programme start="20270102020000 +0100" stop="20270102040000 +0100" channel="espn2.cl">
+    <title lang="es">Leeds United vs. Everton</title>
+  </programme>
+  <programme start="20261230130000 +0100" stop="20261230140000 +0100" channel="espn2.mx">
+    <title lang="es">SportsCenter</title>
+  </programme>
+  <programme start="20261230140000 +0100" stop="20261230150000 +0100" channel="espn2.mx">
+    <title lang="es">SportsCenter</title>
+  </programme>
+  <programme start="20261230150000 +0100" stop="20261230160000 +0100" channel="espn2.mx">
+    <title lang="es">SportsCenter</title>
+  </programme>
+  <programme start="20261230160000 +0100" stop="20261230183000 +0100" channel="espn2.mx">
+    <title lang="es">Abierto de Australia</title>
+  </programme>
+  <programme start="20261230183000 +0100" stop="20261230190000 +0100" channel="espn2.mx">
+    <title lang="es">Dejen domí del año (Especial de SportsCenter)</title>
+  </programme>
+  <programme start="20261230190000 +0100" stop="20261230223000 +0100" channel="espn2.mx">
+    <title lang="es">Penn State vs. Kentucky</title>
+  </programme>
+  <programme start="20261230223000 +0100" stop="20261230233000 +0100" channel="espn2.mx">
+    <title lang="es">SportsCenter</title>
+  </programme>
+  <programme start="20261230233000 +0100" stop="20261231030000 +0100" channel="espn2.mx">
+    <title lang="es">Miami vs. Utah</title>
+  </programme>
+  <programme start="20261231030000 +0100" stop="20261231040000 +0100" channel="espn2.mx">
+    <title lang="es">SportsCenter</title>
+  </programme>
+  <programme start="20261231040000 +0100" stop="20261231050000 +0100" channel="espn2.mx">
+    <title lang="es">SportsCenter</title>
+  </programme>
+  <programme start="20261231050000 +0100" stop="20261231060000 +0100" channel="espn2.mx">
+    <title lang="es">SportsCenter</title>
+  </programme>
+  <programme start="20261231060000 +0100" stop="20261231070000 +0100" channel="espn2.mx">
+    <title lang="es">SportsCenter</title>
+  </programme>
+  <programme start="20261231070000 +0100" stop="20261231080000 +0100" channel="espn2.mx">
+    <title lang="es">Chivas: De vuelta a la gloria</title>
+  </programme>
+  <programme start="20261231080000 +0100" stop="20261231090000 +0100" channel="espn2.mx">
+    <title lang="es">SportsCenter</title>
+  </programme>
+  <programme start="20261231090000 +0100" stop="20261231100000 +0100" channel="espn2.mx">
+    <title lang="es">Enfocados en la pasión tricolor</title>
+  </programme>
+  <programme start="20261231100000 +0100" stop="20261231110000 +0100" channel="espn2.mx">
+    <title lang="es">México, el año del rebaño y de los Pumitas</title>
+  </programme>
+  <programme start="20261231110000 +0100" stop="20261231120000 +0100" channel="espn2.mx">
+    <title lang="es">Chivas: De vuelta a la gloria</title>
+  </programme>
+  <programme start="20261231120000 +0100" stop="20261231130000 +0100" channel="espn2.mx">
+    <title lang="es">Chivas: De vuelta a la gloria</title>
+  </programme>
+  <programme start="20261231130000 +0100" stop="20261231140000 +0100" channel="espn2.mx">
+    <title lang="es">SportsCenter</title>
+  </programme>
+  <programme start="20261231140000 +0100" stop="20261231150000 +0100" channel="espn2.mx">
+    <title lang="es">SportsCenter</title>
+  </programme>
+  <programme start="20261231150000 +0100" stop="20261231160000 +0100" channel="espn2.mx">
+    <title lang="es">Fin de año 2026</title>
+  </programme>
+  <programme start="20261231160000 +0100" stop="20261231193000 +0100" channel="espn2.mx">
+    <title lang="es">Florida vs. Nebraska</title>
+  </programme>
+  <programme start="20261231193000 +0100" stop="20261231230000 +0100" channel="espn2.mx">
+    <title lang="es">USC vs. Ole Miss</title>
+  </programme>
+  <programme start="20261231230000 +0100" stop="20261231233000 +0100" channel="espn2.mx">
+    <title lang="es">Hugo 50, el nacimiento de la leyenda mexicana</title>
+  </programme>
+  <programme start="20261231233000 +0100" stop="20270101003000 +0100" channel="espn2.mx">
+    <title lang="es">Fin de año 2026</title>
+  </programme>
+  <programme start="20270101003000 +0100" stop="20270101010000 +0100" channel="espn2.mx">
+    <title lang="es">Dejen domí del año</title>
+  </programme>
+  <programme start="20270101010000 +0100" stop="20270101020000 +0100" channel="espn2.mx">
+    <title lang="es">Fin de año 2026</title>
+  </programme>
+  <programme start="20270101020000 +0100" stop="20270101030000 +0100" channel="espn2.mx">
+    <title lang="es">SportsCenter</title>
+  </programme>
+  <programme start="20270101030000 +0100" stop="20270101040000 +0100" channel="espn2.mx">
+    <title lang="es">SportsCenter</title>
+  </programme>
+  <programme start="20270101040000 +0100" stop="20270101050000 +0100" channel="espn2.mx">
+    <title lang="es">América: de Jardine a Almada</title>
+  </programme>
+  <programme start="20270101050000 +0100" stop="20270101060000 +0100" channel="espn2.mx">
+    <title lang="es">Top 100 jugadas del año</title>
+  </programme>
+  <programme start="20270101060000 +0100" stop="20270101070000 +0100" channel="espn2.mx">
+    <title lang="es">Top 100 jugadas del año</title>
+  </programme>
+  <programme start="20270101070000 +0100" stop="20270101080000 +0100" channel="espn2.mx">
+    <title lang="es">América: de Jardine a Almada</title>
+  </programme>
+  <programme start="20270101080000 +0100" stop="20270101090000 +0100" channel="espn2.mx">
+    <title lang="es">Top 100 jugadas del año</title>
+  </programme>
+  <programme start="20270101090000 +0100" stop="20270101100000 +0100" channel="espn2.mx">
+    <title lang="es">Enfocados en las leyendas</title>
+  </programme>
+  <programme start="20270101100000 +0100" stop="20270101110000 +0100" channel="espn2.mx">
+    <title lang="es">Selección mexicana: del Vasco a Rafa</title>
+  </programme>
+  <programme start="20270101110000 +0100" stop="20270101112000 +0100" channel="espn2.mx">
+    <title lang="es">ATP Finals 2026</title>
+  </programme>
+  <programme start="20270101112000 +0100" stop="20270101130000 +0100" channel="espn2.mx">
+    <title lang="es">Millwall vs. Wolverhampton Wanderers</title>
+  </programme>
+  <programme start="20261230040000 +0100" stop="20261230063000 +0100" channel="espn3.ar">
+    <title lang="es">Anaheim Ducks vs. Toronto Maple Leafs - NHL</title>
+  </programme>
+  <programme start="20261230063000 +0100" stop="20261230070000 +0100" channel="espn3.ar">
+    <title lang="es">FIM Road Racing World Championship Highlights</title>
+  </programme>
+  <programme start="20261230070000 +0100" stop="20261230080000 +0100" channel="espn3.ar">
+    <title lang="es">Sudáfrica vs. Francia - Nations Championship 2026</title>
+  </programme>
+  <programme start="20261230080000 +0100" stop="20261230120000 +0100" channel="espn3.ar">
+    <title lang="es">ESPN Compact</title>
+  </programme>
+  <programme start="20261230120000 +0100" stop="20261230130000 +0100" channel="espn3.ar">
+    <title lang="es">Campeonato mundial de MotoGP</title>
+  </programme>
+  <programme start="20261230130000 +0100" stop="20261230135800 +0100" channel="espn3.ar">
+    <title lang="es">ESPN Compact</title>
+  </programme>
+  <programme start="20261230135800 +0100" stop="20261230155600 +0100" channel="espn3.ar">
+    <title lang="es">Nations Championship 2026</title>
+  </programme>
+  <programme start="20261230155600 +0100" stop="20261230175400 +0100" channel="espn3.ar">
+    <title lang="es">Nations Championship 2026</title>
+  </programme>
+  <programme start="20261230175400 +0100" stop="20261230195000 +0100" channel="espn3.ar">
+    <title lang="es">Francia vs. Sudáfrica - Rugby Mundial Sub-20</title>
+  </programme>
+  <programme start="20261230195000 +0100" stop="20261230202000 +0100" channel="espn3.ar">
+    <title lang="es">FIM Road Racing World Championship Highlights</title>
+  </programme>
+  <programme start="20261230202000 +0100" stop="20261230223000 +0100" channel="espn3.ar">
+    <title lang="es">Fulham vs. Arsenal - Premier League</title>
+  </programme>
+  <programme start="20261230223000 +0100" stop="20261230230000 +0100" channel="espn3.ar">
+    <title lang="es">Vuelta a España</title>
+  </programme>
+  <programme start="20261230230000 +0100" stop="20261231020000 +0100" channel="espn3.ar">
+    <title lang="es">ESPN Compact</title>
+  </programme>
+  <programme start="20261231020000 +0100" stop="20261231040000 +0100" channel="espn3.ar">
+    <title lang="es">Premier Padel</title>
+  </programme>
+  <programme start="20261231040000 +0100" stop="20261231080000 +0100" channel="espn3.ar">
+    <title lang="es">Premier Padel</title>
+  </programme>
+  <programme start="20261231080000 +0100" stop="20261231140000 +0100" channel="espn3.ar">
+    <title lang="es">Polo</title>
+  </programme>
+  <programme start="20261231140000 +0100" stop="20261231150000 +0100" channel="espn3.ar">
+    <title lang="es">2026 Presidents Cup Official Film</title>
+  </programme>
+  <programme start="20261231150000 +0100" stop="20261231153000 +0100" channel="espn3.ar">
+    <title lang="es">Inside Serie A</title>
+  </programme>
+  <programme start="20261231153000 +0100" stop="20261231160000 +0100" channel="espn3.ar">
+    <title lang="es">FIM Road Racing World Championship Highlights</title>
+  </programme>
+  <programme start="20261231160000 +0100" stop="20261231180000 +0100" channel="espn3.ar">
+    <title lang="es">Inglaterra vs. Nueva Zelanda - Nations Championship 2026</title>
+  </programme>
+  <programme start="20261231180000 +0100" stop="20261231190000 +0100" channel="espn3.ar">
+    <title lang="es">ESPN Compact</title>
+  </programme>
+  <programme start="20261231190000 +0100" stop="20261231200000 +0100" channel="espn3.ar">
+    <title lang="es">Sudáfrica vs. Francia - Nations Championship 2026</title>
+  </programme>
+  <programme start="20261231200000 +0100" stop="20261231220000 +0100" channel="espn3.ar">
+    <title lang="es">Países Bajos vs. Argentina - hockey</title>
+  </programme>
+  <programme start="20261231220000 +0100" stop="20270101000000 +0100" channel="espn3.ar">
+    <title lang="es">Copa Mundial de Hockey Femenino FIH 2026</title>
+  </programme>
+  <programme start="20270101000000 +0100" stop="20270101020000 +0100" channel="espn3.ar">
+    <title lang="es">2026 Women's FIH Hockey World Cup</title>
+  </programme>
+  <programme start="20270101020000 +0100" stop="20270101030000 +0100" channel="espn3.ar">
+    <title lang="es">Goles de la Premier League</title>
+  </programme>
+  <programme start="20270101030000 +0100" stop="20270101033000 +0100" channel="espn3.ar">
+    <title lang="es">ESPN Polo</title>
+  </programme>
+  <programme start="20270101033000 +0100" stop="20270101040000 +0100" channel="espn3.ar">
+    <title lang="es">Inside Serie A</title>
+  </programme>
+  <programme start="20270101040000 +0100" stop="20270101080000 +0100" channel="espn3.ar">
+    <title lang="es">ESPN Compact</title>
+  </programme>
+  <programme start="20270101080000 +0100" stop="20270101130000 +0100" channel="espn3.ar">
+    <title lang="es">Campeonato mundial de MotoGP</title>
+  </programme>
+  <programme start="20270101130000 +0100" stop="20270101133000 +0100" channel="espn3.ar">
+    <title lang="es">Acción de la NBA</title>
+  </programme>
+  <programme start="20270101133000 +0100" stop="20270101140000 +0100" channel="espn3.ar">
+    <title lang="es">Inside Serie A</title>
+  </programme>
+  <programme start="20270101140000 +0100" stop="20270101170000 +0100" channel="espn3.ar">
+    <title lang="es">ESPN Compact</title>
+  </programme>
+  <programme start="20270101170000 +0100" stop="20270101193000 +0100" channel="espn3.ar">
+    <title lang="es">Colorado Avalanche vs. Utah Mammoth - NHL</title>
+  </programme>
+  <programme start="20270101193000 +0100" stop="20270101200000 +0100" channel="espn3.ar">
+    <title lang="es">Aguas Arriba</title>
+  </programme>
+  <programme start="20270101200000 +0100" stop="20270101220000 +0100" channel="espn3.ar">
+    <title lang="es">Nueva Zelanda vs. Francia - Nations Championship 2026</title>
+  </programme>
+  <programme start="20270101220000 +0100" stop="20270102000000 +0100" channel="espn3.ar">
+    <title lang="es">Australia vs. Irlanda - Nations Championship 2026</title>
+  </programme>
+  <programme start="20270102000000 +0100" stop="20270102020000 +0100" channel="espn3.ar">
+    <title lang="es">Australia vs. Francia - Nations Championship 2026</title>
+  </programme>
+  <programme start="20270102020000 +0100" stop="20270102030000 +0100" channel="espn3.ar">
+    <title lang="es">ESPN Compact</title>
+  </programme>
+  <programme start="20270102030000 +0100" stop="20270102033000 +0100" channel="espn3.ar">
+    <title lang="es">Premier League Preview Show</title>
+  </programme>
+  <programme start="20270102033000 +0100" stop="20270102040000 +0100" channel="espn3.ar">
+    <title lang="es">ESPN Polo</title>
+  </programme>
+  <programme start="20261230040000 +0100" stop="20261230063000 +0100" channel="espn3.cl">
+    <title lang="es">Anaheim Ducks vs. Toronto Maple Leafs (Hockey NHL)</title>
+  </programme>
+  <programme start="20261230063000 +0100" stop="20261230070000 +0100" channel="espn3.cl">
+    <title lang="es">FIM Road Racing World Championship Highlights</title>
+  </programme>
+  <programme start="20261230070000 +0100" stop="20261230080000 +0100" channel="espn3.cl">
+    <title lang="es">Sudáfrica vs. Francia (Nations Championship 2026)</title>
+  </programme>
+  <programme start="20261230080000 +0100" stop="20261230120000 +0100" channel="espn3.cl">
+    <title lang="es">ESPN Compact</title>
+  </programme>
+  <programme start="20261230120000 +0100" stop="20261230130000 +0100" channel="espn3.cl">
+    <title lang="es">Campeonato mundial de MotoGP</title>
+  </programme>
+  <programme start="20261230130000 +0100" stop="20261230135800 +0100" channel="espn3.cl">
+    <title lang="es">ESPN Compact</title>
+  </programme>
+  <programme start="20261230135800 +0100" stop="20261230155600 +0100" channel="espn3.cl">
+    <title lang="es">Nations Championship 2026</title>
+  </programme>
+  <programme start="20261230155600 +0100" stop="20261230175400 +0100" channel="espn3.cl">
+    <title lang="es">Nations Championship 2026</title>
+  </programme>
+  <programme start="20261230175400 +0100" stop="20261230195000 +0100" channel="espn3.cl">
+    <title lang="es">Francia vs. Sudáfrica (Rugby Campeonato Mundial Sub-20)</title>
+  </programme>
+  <programme start="20261230195000 +0100" stop="20261230202000 +0100" channel="espn3.cl">
+    <title lang="es">FIM Road Racing World Championship Highlights</title>
+  </programme>
+  <programme start="20261230202000 +0100" stop="20261230223000 +0100" channel="espn3.cl">
+    <title lang="es">Fulham vs. Arsenal</title>
+  </programme>
+  <programme start="20261230223000 +0100" stop="20261230230000 +0100" channel="espn3.cl">
+    <title lang="es">Vuelta a España</title>
+  </programme>
+  <programme start="20261230230000 +0100" stop="20261231020000 +0100" channel="espn3.cl">
+    <title lang="es">ESPN Compact</title>
+  </programme>
+  <programme start="20261231020000 +0100" stop="20261231040000 +0100" channel="espn3.cl">
+    <title lang="es">Premier Padel</title>
+  </programme>
+  <programme start="20261231040000 +0100" stop="20261231080000 +0100" channel="espn3.cl">
+    <title lang="es">Premier Padel</title>
+  </programme>
+  <programme start="20261231080000 +0100" stop="20261231140000 +0100" channel="espn3.cl">
+    <title lang="es">Polo</title>
+  </programme>
+  <programme start="20261231140000 +0100" stop="20261231150000 +0100" channel="espn3.cl">
+    <title lang="es">2026 Presidents Cup Official Film</title>
+  </programme>
+  <programme start="20261231150000 +0100" stop="20261231153000 +0100" channel="espn3.cl">
+    <title lang="es">Inside Serie A</title>
+  </programme>
+  <programme start="20261231153000 +0100" stop="20261231160000 +0100" channel="espn3.cl">
+    <title lang="es">FIM Road Racing World Championship Highlights</title>
+  </programme>
+  <programme start="20261231160000 +0100" stop="20261231180000 +0100" channel="espn3.cl">
+    <title lang="es">Inglaterra vs. Nueva Zelanda (Nations Championship 2026)</title>
+  </programme>
+  <programme start="20261231180000 +0100" stop="20261231190000 +0100" channel="espn3.cl">
+    <title lang="es">ESPN Compact</title>
+  </programme>
+  <programme start="20261231190000 +0100" stop="20261231200000 +0100" channel="espn3.cl">
+    <title lang="es">Sudáfrica vs. Francia</title>
+  </programme>
+  <programme start="20261231200000 +0100" stop="20261231220000 +0100" channel="espn3.cl">
+    <title lang="es">Países Bajos vs. Argentina</title>
+  </programme>
+  <programme start="20261231220000 +0100" stop="20270101000000 +0100" channel="espn3.cl">
+    <title lang="es">Copa Mundial de Hockey Femenino FIH 2026</title>
+  </programme>
+  <programme start="20270101000000 +0100" stop="20270101020000 +0100" channel="espn3.cl">
+    <title lang="es">2026 Women's FIH Hockey World Cup</title>
+  </programme>
+  <programme start="20270101020000 +0100" stop="20270101030000 +0100" channel="espn3.cl">
+    <title lang="es">Goles de la Premier League</title>
+  </programme>
+  <programme start="20270101030000 +0100" stop="20270101033000 +0100" channel="espn3.cl">
+    <title lang="es">ESPN Polo</title>
+  </programme>
+  <programme start="20270101033000 +0100" stop="20270101040000 +0100" channel="espn3.cl">
+    <title lang="es">Inside Serie A</title>
+  </programme>
+  <programme start="20270101040000 +0100" stop="20270101080000 +0100" channel="espn3.cl">
+    <title lang="es">ESPN Compact</title>
+  </programme>
+  <programme start="20270101080000 +0100" stop="20270101130000 +0100" channel="espn3.cl">
+    <title lang="es">Campeonato mundial de MotoGP</title>
+  </programme>
+  <programme start="20270101130000 +0100" stop="20270101133000 +0100" channel="espn3.cl">
+    <title lang="es">Acción de la NBA</title>
+  </programme>
+  <programme start="20270101133000 +0100" stop="20270101140000 +0100" channel="espn3.cl">
+    <title lang="es">Inside Serie A</title>
+  </programme>
+  <programme start="20270101140000 +0100" stop="20270101170000 +0100" channel="espn3.cl">
+    <title lang="es">ESPN Compact</title>
+  </programme>
+  <programme start="20270101170000 +0100" stop="20270101193000 +0100" channel="espn3.cl">
+    <title lang="es">Colorado Avalanche vs. Utah Mammoth (Hockey NHL)</title>
+  </programme>
+  <programme start="20270101193000 +0100" stop="20270101200000 +0100" channel="espn3.cl">
+    <title lang="es">Aguas Arriba</title>
+  </programme>
+  <programme start="20270101200000 +0100" stop="20270101220000 +0100" channel="espn3.cl">
+    <title lang="es">Nueva Zelanda vs. Francia</title>
+  </programme>
+  <programme start="20270101220000 +0100" stop="20270102000000 +0100" channel="espn3.cl">
+    <title lang="es">Australia vs. Irlanda</title>
+  </programme>
+  <programme start="20270102000000 +0100" stop="20270102020000 +0100" channel="espn3.cl">
+    <title lang="es">Australia vs. Francia</title>
+  </programme>
+  <programme start="20270102020000 +0100" stop="20270102030000 +0100" channel="espn3.cl">
+    <title lang="es">ESPN Compact</title>
+  </programme>
+  <programme start="20270102030000 +0100" stop="20270102033000 +0100" channel="espn3.cl">
+    <title lang="es">Premier League Preview Show</title>
+  </programme>
+  <programme start="20270102033000 +0100" stop="20270102040000 +0100" channel="espn3.cl">
+    <title lang="es">ESPN Polo</title>
+  </programme>
+  <programme start="20261230130000 +0100" stop="20261230140000 +0100" channel="espn3.mx">
+    <title lang="es">SportsCenter</title>
+  </programme>
+  <programme start="20261230160000 +0100" stop="20261230173000 +0100" channel="espn3.mx">
+    <title lang="es">First Take</title>
+  </programme>
+  <programme start="20261230173000 +0100" stop="20261230210000 +0100" channel="espn3.mx">
+    <title lang="es">Louisville Cardinals vs. Auburn Tigers</title>
+  </programme>
+  <programme start="20261230210000 +0100" stop="20261230220000 +0100" channel="espn3.mx">
+    <title lang="es">Fútbol Picante: El rebaño de Milito en 2026</title>
+  </programme>
+  <programme start="20261230220000 +0100" stop="20261230223000 +0100" channel="espn3.mx">
+    <title lang="es">Acción de la NBA</title>
+  </programme>
+  <programme start="20261230223000 +0100" stop="20261230230000 +0100" channel="espn3.mx">
+    <title lang="es">EFL Highlights</title>
+  </programme>
+  <programme start="20261230230000 +0100" stop="20261231010000 +0100" channel="espn3.mx">
+    <title lang="es">Southampton vs. West Ham United</title>
+  </programme>
+  <programme start="20261231060000 +0100" stop="20261231080000 +0100" channel="espn3.mx">
+    <title lang="es">Stanford vs. Notre Dame</title>
+  </programme>
+  <programme start="20261231110000 +0100" stop="20261231130000 +0100" channel="espn3.mx">
+    <title lang="es">Valley Suns vs. Capitanes de Ciudad de México</title>
+  </programme>
+  <programme start="20261231140000 +0100" stop="20261231160000 +0100" channel="espn3.mx">
+    <title lang="es">First Take</title>
+  </programme>
+  <programme start="20261231160000 +0100" stop="20261231180000 +0100" channel="espn3.mx">
+    <title lang="es">Ronda final, Medinah Country Club (PGA Tour - Presidents Cup)</title>
+  </programme>
+  <programme start="20261231180000 +0100" stop="20261231183000 +0100" channel="espn3.mx">
+    <title lang="es">EFL Highlights</title>
+  </programme>
+  <programme start="20261231183000 +0100" stop="20261231203000 +0100" channel="espn3.mx">
+    <title lang="es">Stanford vs. Notre Dame</title>
+  </programme>
+  <programme start="20261231203000 +0100" stop="20261231210000 +0100" channel="espn3.mx">
+    <title lang="es">Racing on the Edge</title>
+  </programme>
+  <programme start="20261231210000 +0100" stop="20261231230000 +0100" channel="espn3.mx">
+    <title lang="es">Valley Suns vs. Capitanes de Ciudad de México</title>
+  </programme>
+  <programme start="20261231230000 +0100" stop="20261231233000 +0100" channel="espn3.mx">
+    <title lang="es">EFL Highlights</title>
+  </programme>
+  <programme start="20261231233000 +0100" stop="20270101030000 +0100" channel="espn3.mx">
+    <title lang="es">Baylor vs. Missouri</title>
+  </programme>
+  <programme start="20270101030000 +0100" stop="20270101050000 +0100" channel="espn3.mx">
+    <title lang="es">Miami vs. Utah</title>
+  </programme>
+  <programme start="20270101050000 +0100" stop="20270101070000 +0100" channel="espn3.mx">
+    <title lang="es">Florida vs. Nebraska</title>
+  </programme>
+  <programme start="20270101070000 +0100" stop="20270101090000 +0100" channel="espn3.mx">
+    <title lang="es">Western Kentucky vs. Kennesaw State</title>
+  </programme>
+  <programme start="20270101090000 +0100" stop="20270101110000 +0100" channel="espn3.mx">
+    <title lang="es">USC vs. Ole Miss</title>
+  </programme>
+  <programme start="20270101110000 +0100" stop="20270101120000 +0100" channel="espn3.mx">
+    <title lang="es">SportsCenter</title>
+  </programme>
+  <programme start="20270101120000 +0100" stop="20270101140000 +0100" channel="espn3.mx">
+    <title lang="es">Get Up!</title>
+  </programme>
+  <programme start="20270101120000 +0100" stop="20270101140000 +0100" channel="espn3.mx">
+    <title lang="es">Get Up!</title>
+  </programme>
+  <programme start="20261230203000 +0100" stop="20261230223000 +0100" channel="espn4.ar">
+    <title lang="es">Crystal Palace vs. Bournemouth - Premier League</title>
+  </programme>
+  <programme start="20261230203000 +0100" stop="20261230223000 +0100" channel="espn4.cl">
+    <title lang="es">Crystal Palace vs. Bournemouth - Premier League</title>
+  </programme>
+  <programme start="20261230130000 +0100" stop="20261230140000 +0100" channel="espn4.mx">
+    <title lang="es">Lo mejor de los Grand Slams (ESPN Tenis)</title>
+  </programme>
+  <programme start="20261230140000 +0100" stop="20261230160000 +0100" channel="espn4.mx">
+    <title lang="es">Valley Suns vs. Capitanes de Ciudad de México</title>
+  </programme>
+  <programme start="20261230160000 +0100" stop="20261230180000 +0100" channel="espn4.mx">
+    <title lang="es">The Pat McAfee Show</title>
+  </programme>
+  <programme start="20261230180000 +0100" stop="20261230200000 +0100" channel="espn4.mx">
+    <title lang="es">Stanford vs. Notre Dame</title>
+  </programme>
+  <programme start="20261230200000 +0100" stop="20261230220000 +0100" channel="espn4.mx">
+    <title lang="es">California vs. North Carolina</title>
+  </programme>
+  <programme start="20261230220000 +0100" stop="20261230230000 +0100" channel="espn4.mx">
+    <title lang="es">Selección mexicana, ¿de ilusión a dudas?</title>
+  </programme>
+  <programme start="20261230230000 +0100" stop="20261231000000 +0100" channel="espn4.mx">
+    <title lang="es">Enfocados en la pasión tricolor</title>
+  </programme>
+  <programme start="20261231000000 +0100" stop="20261231010000 +0100" channel="espn4.mx">
+    <title lang="es">México, el año del rebaño y de los Pumitas</title>
+  </programme>
+  <programme start="20261231010000 +0100" stop="20261231020000 +0100" channel="espn4.mx">
+    <title lang="es">NFL Semanal</title>
+  </programme>
+  <programme start="20261231020000 +0100" stop="20261231030000 +0100" channel="espn4.mx">
+    <title lang="es">NFL Pro Bowl Selection Show</title>
+  </programme>
+  <programme start="20261231030000 +0100" stop="20261231040000 +0100" channel="espn4.mx">
+    <title lang="es">Final masculina, Compacto Premier Padel Barcelona</title>
+  </programme>
+  <programme start="20261231040000 +0100" stop="20261231043000 +0100" channel="espn4.mx">
+    <title lang="es">EFL Highlights</title>
+  </programme>
+  <programme start="20261231043000 +0100" stop="20261231050000 +0100" channel="espn4.mx">
+    <title lang="es">Acción de la NBA</title>
+  </programme>
+  <programme start="20261231050000 +0100" stop="20261231060000 +0100" channel="espn4.mx">
+    <title lang="es">Selección mexicana, ¿de ilusión a dudas?</title>
+  </programme>
+  <programme start="20261231060000 +0100" stop="20261231070000 +0100" channel="espn4.mx">
+    <title lang="es">Enfocados en la pasión tricolor</title>
+  </programme>
+  <programme start="20261231070000 +0100" stop="20261231090000 +0100" channel="espn4.mx">
+    <title lang="es">Stanford vs. Notre Dame</title>
+  </programme>
+  <programme start="20261231090000 +0100" stop="20261231093000 +0100" channel="espn4.mx">
+    <title lang="es">EFL Highlights</title>
+  </programme>
+  <programme start="20261231093000 +0100" stop="20261231100000 +0100" channel="espn4.mx">
+    <title lang="es">Acción de la NBA</title>
+  </programme>
+  <programme start="20261231100000 +0100" stop="20261231120000 +0100" channel="espn4.mx">
+    <title lang="es">Miami vs. Utah</title>
+  </programme>
+  <programme start="20261231120000 +0100" stop="20261231130000 +0100" channel="espn4.mx">
+    <title lang="es">México, el año del rebaño y de los Pumitas</title>
+  </programme>
+  <programme start="20261231130000 +0100" stop="20261231133000 +0100" channel="espn4.mx">
+    <title lang="es">Hugo 50, el nacimiento de la leyenda mexicana</title>
+  </programme>
+  <programme start="20261231133000 +0100" stop="20261231140000 +0100" channel="espn4.mx">
+    <title lang="es">Racing on the Edge</title>
+  </programme>
+  <programme start="20261231140000 +0100" stop="20261231160000 +0100" channel="espn4.mx">
+    <title lang="es">Ronda final, Medinah Country Club</title>
+  </programme>
+  <programme start="20261231160000 +0100" stop="20261231180000 +0100" channel="espn4.mx">
+    <title lang="es">Philadelphia 76ers vs. Phoenix Suns</title>
+  </programme>
+  <programme start="20261231180000 +0100" stop="20261231200000 +0100" channel="espn4.mx">
+    <title lang="es">David Benavidez vs. Michal Cieslak (ESPN Knockout)</title>
+  </programme>
+  <programme start="20261231200000 +0100" stop="20261231210000 +0100" channel="espn4.mx">
+    <title lang="es">Final femenina, Compacto Premier Padel Barcelona</title>
+  </programme>
+  <programme start="20261231210000 +0100" stop="20261231220000 +0100" channel="espn4.mx">
+    <title lang="es">Final masculina, Compacto Premier Padel Barcelona</title>
+  </programme>
+  <programme start="20261231220000 +0100" stop="20270101000000 +0100" channel="espn4.mx">
+    <title lang="es">Western Kentucky vs. Kennesaw State</title>
+  </programme>
+  <programme start="20270101000000 +0100" stop="20270101020000 +0100" channel="espn4.mx">
+    <title lang="es">Oklahoma vs. Ole Miss</title>
+  </programme>
+  <programme start="20270101020000 +0100" stop="20270101040000 +0100" channel="espn4.mx">
+    <title lang="es">Philadelphia 76ers vs. Phoenix Suns</title>
+  </programme>
+  <programme start="20270101040000 +0100" stop="20270101043000 +0100" channel="espn4.mx">
+    <title lang="es">Racing on the Edge</title>
+  </programme>
+  <programme start="20270101043000 +0100" stop="20270101050000 +0100" channel="espn4.mx">
+    <title lang="es">NFL Films Presents</title>
+  </programme>
+  <programme start="20270101050000 +0100" stop="20270101060000 +0100" channel="espn4.mx">
+    <title lang="es">El balance de los 4 grandes</title>
+  </programme>
+  <programme start="20270101060000 +0100" stop="20270101070000 +0100" channel="espn4.mx">
+    <title lang="es">Enfocados en las leyendas</title>
+  </programme>
+  <programme start="20270101070000 +0100" stop="20270101080000 +0100" channel="espn4.mx">
+    <title lang="es">Final femenina, Premier Padel Barcelona</title>
+  </programme>
+  <programme start="20270101080000 +0100" stop="20270101090000 +0100" channel="espn4.mx">
+    <title lang="es">Final masculina, Premier Padel Barcelona</title>
+  </programme>
+  <programme start="20270101090000 +0100" stop="20270101093000 +0100" channel="espn4.mx">
+    <title lang="es">Racing on the Edge</title>
+  </programme>
+  <programme start="20270101093000 +0100" stop="20270101100000 +0100" channel="espn4.mx">
+    <title lang="es">NFL Films Presents</title>
+  </programme>
+  <programme start="20270101100000 +0100" stop="20270101120000 +0100" channel="espn4.mx">
+    <title lang="es">Florida vs. Nebraska</title>
+  </programme>
+  <programme start="20270101120000 +0100" stop="20270101130000 +0100" channel="espn4.mx">
+    <title lang="es">Selección mexicana: del Vasco a Rafa</title>
+  </programme>
+  <programme start="20261230040000 +0100" stop="20261230060000 +0100" channel="espn5.cl">
+    <title lang="es">Tottenham vs. Brighton</title>
+  </programme>
+  <programme start="20261230060000 +0100" stop="20261230080000 +0100" channel="espn5.cl">
+    <title lang="es">ESPN 5 Chile</title>
+  </programme>
+  <programme start="20261230080000 +0100" stop="20261230100000 +0100" channel="espn5.cl">
+    <title lang="es">ESPN Compact</title>
+  </programme>
+  <programme start="20261230100000 +0100" stop="20261230110000 +0100" channel="espn5.cl">
+    <title lang="es">ESPN 5 Chile</title>
+  </programme>
+  <programme start="20261230110000 +0100" stop="20261230140000 +0100" channel="espn5.cl">
+    <title lang="es">ESPN Compact</title>
+  </programme>
+  <programme start="20261230140000 +0100" stop="20261230160000 +0100" channel="espn5.cl">
+    <title lang="es">ESPN 5 Chile</title>
+  </programme>
+  <programme start="20261230160000 +0100" stop="20261230180000 +0100" channel="espn5.cl">
+    <title lang="es">ESPN Knockout</title>
+  </programme>
+  <programme start="20261230180000 +0100" stop="20261230200000 +0100" channel="espn5.cl">
+    <title lang="es">ESPN 5 Chile</title>
+  </programme>
+  <programme start="20261230200000 +0100" stop="20261230230000 +0100" channel="espn5.cl">
+    <title lang="es">Campeonato mundial de MotoGP</title>
+  </programme>
+  <programme start="20261230230000 +0100" stop="20261231010000 +0100" channel="espn5.cl">
+    <title lang="es">Newcastle United vs. Nottingham Forest</title>
+  </programme>
+  <programme start="20261231010000 +0100" stop="20261231030000 +0100" channel="espn5.cl">
+    <title lang="es">Aston Villa vs. Liverpool</title>
+  </programme>
+  <programme start="20261231030000 +0100" stop="20261231040000 +0100" channel="espn5.cl">
+    <title lang="es">UEFA Europa &amp; Conference League Magazine</title>
+  </programme>
+  <programme start="20261231040000 +0100" stop="20261231080000 +0100" channel="espn5.cl">
+    <title lang="es">Pádel</title>
+  </programme>
+  <programme start="20261231080000 +0100" stop="20261231140000 +0100" channel="espn5.cl">
+    <title lang="es">ESPN Compact</title>
+  </programme>
+  <programme start="20261231140000 +0100" stop="20261231160000 +0100" channel="espn5.cl">
+    <title lang="es">Chile vs. Paraguay (World Rugby Nations Cup 2026)</title>
+  </programme>
+  <programme start="20261231160000 +0100" stop="20261231180000 +0100" channel="espn5.cl">
+    <title lang="es">World Rugby Nations Cup 2026</title>
+  </programme>
+  <programme start="20261231180000 +0100" stop="20261231200000 +0100" channel="espn5.cl">
+    <title lang="es">Chile vs. Paraguay</title>
+  </programme>
+  <programme start="20261231200000 +0100" stop="20270101010000 +0100" channel="espn5.cl">
+    <title lang="es">ESPN Knockout</title>
+  </programme>
+  <programme start="20270101010000 +0100" stop="20270101020000 +0100" channel="espn5.cl">
+    <title lang="es">NFL Live desde México</title>
+  </programme>
+  <programme start="20270101020000 +0100" stop="20270101040000 +0100" channel="espn5.cl">
+    <title lang="es">ESPN 5 Chile</title>
+  </programme>
+  <programme start="20270101040000 +0100" stop="20270101120000 +0100" channel="espn5.cl">
+    <title lang="es">ESPN 5 Chile</title>
+  </programme>
+  <programme start="20270101120000 +0100" stop="20270101122000 +0100" channel="espn5.cl">
+    <title lang="es">Palmeiras vs. Estudiantes de La Plata</title>
+  </programme>
+  <programme start="20270101122000 +0100" stop="20270101132000 +0100" channel="espn5.cl">
+    <title lang="es">Goles de la Premier League</title>
+  </programme>
+  <programme start="20270101132000 +0100" stop="20270101153000 +0100" channel="espn5.cl">
+    <title lang="es">Millwall vs. Wolverhampton Wanderers</title>
+  </programme>
+  <programme start="20270101153000 +0100" stop="20270101160000 +0100" channel="espn5.cl">
+    <title lang="es">Acción de la NBA</title>
+  </programme>
+  <programme start="20270101160000 +0100" stop="20270101180000 +0100" channel="espn5.cl">
+    <title lang="es">ESPN Compact</title>
+  </programme>
+  <programme start="20270101180000 +0100" stop="20270101182000 +0100" channel="espn5.cl">
+    <title lang="es">Palmeiras vs. Estudiantes de La Plata</title>
+  </programme>
+  <programme start="20270101182000 +0100" stop="20270101203000 +0100" channel="espn5.cl">
+    <title lang="es">Burnley vs. Sheffield United</title>
+  </programme>
+  <programme start="20270101203000 +0100" stop="20270101210000 +0100" channel="espn5.cl">
+    <title lang="es">Acción de la NBA</title>
+  </programme>
+  <programme start="20270101210000 +0100" stop="20270102000000 +0100" channel="espn5.cl">
+    <title lang="es">ESPN Knockout</title>
+  </programme>
+  <programme start="20270102000000 +0100" stop="20270102020000 +0100" channel="espn5.cl">
+    <title lang="es">Leeds United vs. Everton</title>
+  </programme>
+  <programme start="20270102020000 +0100" stop="20270102040000 +0100" channel="espn5.cl">
+    <title lang="es">ESPN Compact</title>
+  </programme>
+  <programme start="20261230040000 +0100" stop="20261230060000 +0100" channel="espn6.cl">
+    <title lang="es">ESPN Knockout</title>
+  </programme>
+  <programme start="20261230060000 +0100" stop="20261230080000 +0100" channel="espn6.cl">
+    <title lang="es">Wrexham vs. Blackburn Rovers</title>
+  </programme>
+  <programme start="20261230080000 +0100" stop="20261230110000 +0100" channel="espn6.cl">
+    <title lang="es">Milwaukee Brewers vs. Tampa Bay Rays (Serie Mundial MLB 2026)</title>
+  </programme>
+  <programme start="20261230110000 +0100" stop="20261230133000 +0100" channel="espn6.cl">
+    <title lang="es">Hockey NHL</title>
+  </programme>
+  <programme start="20261230133000 +0100" stop="20261230140000 +0100" channel="espn6.cl">
+    <title lang="es">FIM Road Racing World Championship Highlights</title>
+  </programme>
+  <programme start="20261230140000 +0100" stop="20261231010000 +0100" channel="espn6.cl">
+    <title lang="es">ESPN Compact</title>
+  </programme>
+  <programme start="20261231010000 +0100" stop="20261231020000 +0100" channel="espn6.cl">
+    <title lang="es">Palmeiras vs. Estudiantes de La Plata</title>
+  </programme>
+  <programme start="20261231020000 +0100" stop="20261231030000 +0100" channel="espn6.cl">
+    <title lang="es">Australian Open 2026 Official Film The Score</title>
+  </programme>
+  <programme start="20261231030000 +0100" stop="20261231040000 +0100" channel="espn6.cl">
+    <title lang="es">Roland-Garros 2026</title>
+  </programme>
+  <programme start="20261231040000 +0100" stop="20261231070000 +0100" channel="espn6.cl">
+    <title lang="es">Campeonato de Wimbledon 2026</title>
+  </programme>
+  <programme start="20261231070000 +0100" stop="20261231080000 +0100" channel="espn6.cl">
+    <title lang="es">2026 US Open Review Show</title>
+  </programme>
+  <programme start="20261231080000 +0100" stop="20261231120000 +0100" channel="espn6.cl">
+    <title lang="es">ESPN Knockout</title>
+  </programme>
+  <programme start="20261231120000 +0100" stop="20261231150000 +0100" channel="espn6.cl">
+    <title lang="es">New York Giants vs. Detroit Lions (NFL)</title>
+  </programme>
+  <programme start="20261231150000 +0100" stop="20261231160000 +0100" channel="espn6.cl">
+    <title lang="es">NFL Semanal</title>
+  </programme>
+  <programme start="20261231160000 +0100" stop="20261231170000 +0100" channel="espn6.cl">
+    <title lang="es">World Baseball Classic Recap</title>
+  </programme>
+  <programme start="20261231170000 +0100" stop="20261231200000 +0100" channel="espn6.cl">
+    <title lang="es">Tampa Bay Rays vs. Milwaukee Brewers</title>
+  </programme>
+  <programme start="20261231200000 +0100" stop="20270101040000 +0100" channel="espn6.cl">
+    <title lang="es">ESPN Compact</title>
+  </programme>
+  <programme start="20270101040000 +0100" stop="20270101080000 +0100" channel="espn6.cl">
+    <title lang="es">ESPN Compact</title>
+  </programme>
+  <programme start="20270101080000 +0100" stop="20270101110000 +0100" channel="espn6.cl">
+    <title lang="es">Milwaukee Brewers vs. Tampa Bay Rays</title>
+  </programme>
+  <programme start="20270101110000 +0100" stop="20270101140000 +0100" channel="espn6.cl">
+    <title lang="es">Futbol Americano NFL</title>
+  </programme>
+  <programme start="20270101140000 +0100" stop="20270101170000 +0100" channel="espn6.cl">
+    <title lang="es">Roland-Garros 2026</title>
+  </programme>
+  <programme start="20270101170000 +0100" stop="20270101200000 +0100" channel="espn6.cl">
+    <title lang="es">Tenis US Open 2026</title>
+  </programme>
+  <programme start="20270101200000 +0100" stop="20270102000000 +0100" channel="espn6.cl">
+    <title lang="es">Premier Padel</title>
+  </programme>
+  <programme start="20270102000000 +0100" stop="20270102040000 +0100" channel="espn6.cl">
+    <title lang="es">ESPN Compact</title>
+  </programme>
+  <programme start="20261230040000 +0100" stop="20261230050000 +0100" channel="espn7.cl">
+    <title lang="es">World Baseball Classic Recap</title>
+  </programme>
+  <programme start="20261230050000 +0100" stop="20261230080000 +0100" channel="espn7.cl">
+    <title lang="es">Tampa Bay Rays vs. Milwaukee Brewers</title>
+  </programme>
+  <programme start="20261230080000 +0100" stop="20261230140000 +0100" channel="espn7.cl">
+    <title lang="es">ESPN Compact</title>
+  </programme>
+  <programme start="20261230140000 +0100" stop="20261230160000 +0100" channel="espn7.cl">
+    <title lang="es">Nueva Zelanda vs. Francia</title>
+  </programme>
+  <programme start="20261230160000 +0100" stop="20261230180000 +0100" channel="espn7.cl">
+    <title lang="es">Australia vs. Irlanda</title>
+  </programme>
+  <programme start="20261230180000 +0100" stop="20261230200000 +0100" channel="espn7.cl">
+    <title lang="es">Australia vs. Francia</title>
+  </programme>
+  <programme start="20261230200000 +0100" stop="20261230230000 +0100" channel="espn7.cl">
+    <title lang="es">Tenis Australian Open 2026</title>
+  </programme>
+  <programme start="20261230230000 +0100" stop="20261231020000 +0100" channel="espn7.cl">
+    <title lang="es">Campeonato de Wimbledon 2026</title>
+  </programme>
+  <programme start="20261231020000 +0100" stop="20261231040000 +0100" channel="espn7.cl">
+    <title lang="es">Tampa Bay Rays vs. Milwaukee Brewers</title>
+  </programme>
+  <programme start="20261231040000 +0100" stop="20261231050000 +0100" channel="espn7.cl">
+    <title lang="es">Tampa Bay Rays vs. Milwaukee Brewers</title>
+  </programme>
+  <programme start="20261231050000 +0100" stop="20261231053000 +0100" channel="espn7.cl">
+    <title lang="es">EFL Highlights</title>
+  </programme>
+  <programme start="20261231053000 +0100" stop="20261231060000 +0100" channel="espn7.cl">
+    <title lang="es">Rugby de Francia</title>
+  </programme>
+  <programme start="20261231060000 +0100" stop="20261231080000 +0100" channel="espn7.cl">
+    <title lang="es">Wrexham vs. Blackburn Rovers</title>
+  </programme>
+  <programme start="20261231080000 +0100" stop="20261231140000 +0100" channel="espn7.cl">
+    <title lang="es">Polo</title>
+  </programme>
+  <programme start="20261231140000 +0100" stop="20261231190000 +0100" channel="espn7.cl">
+    <title lang="es">ESPN Compact</title>
+  </programme>
+  <programme start="20261231190000 +0100" stop="20261231200000 +0100" channel="espn7.cl">
+    <title lang="es">Atlético Mineiro vs. Boca Juniors</title>
+  </programme>
+  <programme start="20261231200000 +0100" stop="20270101020000 +0100" channel="espn7.cl">
+    <title lang="es">Premier Padel</title>
+  </programme>
+  <programme start="20270101020000 +0100" stop="20270101040000 +0100" channel="espn7.cl">
+    <title lang="es">ESPN Compact</title>
+  </programme>
+  <programme start="20270101040000 +0100" stop="20270101070000 +0100" channel="espn7.cl">
+    <title lang="es">ESPN Compact</title>
+  </programme>
+  <programme start="20270101070000 +0100" stop="20270101080000 +0100" channel="espn7.cl">
+    <title lang="es">Palmeiras vs. Estudiantes de La Plata</title>
+  </programme>
+  <programme start="20270101080000 +0100" stop="20270101140000 +0100" channel="espn7.cl">
+    <title lang="es">ESPN Compact</title>
+  </programme>
+  <programme start="20270101140000 +0100" stop="20270101180000 +0100" channel="espn7.cl">
+    <title lang="es">ESPN Knockout</title>
+  </programme>
+  <programme start="20270101180000 +0100" stop="20270101230000 +0100" channel="espn7.cl">
+    <title lang="es">ESPN Compact</title>
+  </programme>
+  <programme start="20270101230000 +0100" stop="20270102030000 +0100" channel="espn7.cl">
+    <title lang="es">Fútbol EFL Championship</title>
+  </programme>
+  <programme start="20270102030000 +0100" stop="20270102040000 +0100" channel="espn7.cl">
+    <title lang="es">Milwaukee Brewers vs. Tampa Bay Rays</title>
+  </programme>
+  <programme start="20261230074000 +0100" stop="20261230080500 +0100" channel="espnpremium.ar">
+    <title lang="es">Fútbol Argentino Primera División - Superclásico Boca vs. River, resumen</title>
+  </programme>
+  <programme start="20261230081500 +0100" stop="20261230100500 +0100" channel="espnpremium.ar">
+    <title lang="es">Huracán vs. Racing Club</title>
+  </programme>
+  <programme start="20261230100500 +0100" stop="20261230115500 +0100" channel="espnpremium.ar">
+    <title lang="es">Instituto vs. Talleres (Cba.)</title>
+  </programme>
+  <programme start="20261230115500 +0100" stop="20261230134500 +0100" channel="espnpremium.ar">
+    <title lang="es">Boca Juniors vs. Unión</title>
+  </programme>
+  <programme start="20261230135000 +0100" stop="20261230154000 +0100" channel="espnpremium.ar">
+    <title lang="es">Rosario Central vs. Ind. Rivadavia</title>
+  </programme>
+  <programme start="20261230154000 +0100" stop="20261230173000 +0100" channel="espnpremium.ar">
+    <title lang="es">Atl. Tucumán vs. Rosario Central</title>
+  </programme>
+  <programme start="20261230173000 +0100" stop="20261230182500 +0100" channel="espnpremium.ar">
+    <title lang="es">Sarmiento vs. River Plate, resumen</title>
+  </programme>
+  <programme start="20261230182500 +0100" stop="20261230192000 +0100" channel="espnpremium.ar">
+    <title lang="es">Boca Juniors vs. Talleres (Cba.), resumen</title>
+  </programme>
+  <programme start="20261230192000 +0100" stop="20261230211000 +0100" channel="espnpremium.ar">
+    <title lang="es">Gimnasia (LP) vs. Gimnasia y Esgrima (M)</title>
+  </programme>
+  <programme start="20261230211000 +0100" stop="20261230230000 +0100" channel="espnpremium.ar">
+    <title lang="es">Vélez Sarsfield vs. Estudiantes (LP)</title>
+  </programme>
+  <programme start="20261230230000 +0100" stop="20261231005000 +0100" channel="espnpremium.ar">
+    <title lang="es">Instituto vs. Boca Juniors</title>
+  </programme>
+  <programme start="20261231005000 +0100" stop="20261231024000 +0100" channel="espnpremium.ar">
+    <title lang="es">Lanús vs. Independiente</title>
+  </programme>
+  <programme start="20261231024000 +0100" stop="20261231033500 +0100" channel="espnpremium.ar">
+    <title lang="es">River Plate vs. Rosario Central, final Clausura 2026, resumen</title>
+  </programme>
+  <programme start="20261230040000 +0100" stop="20261230060000 +0100" channel="espnpremium.cl">
+    <title lang="es">Southampton vs. West Ham United</title>
+  </programme>
+  <programme start="20261230060000 +0100" stop="20261230070000 +0100" channel="espnpremium.cl">
+    <title lang="es">El Show de la Copa Libertadores</title>
+  </programme>
+  <programme start="20261230070000 +0100" stop="20261230080000 +0100" channel="espnpremium.cl">
+    <title lang="es">El show de la CONMEBOL</title>
+  </programme>
+  <programme start="20261230080000 +0100" stop="20261230100000 +0100" channel="espnpremium.cl">
+    <title lang="es">Southampton vs. West Ham United</title>
+  </programme>
+  <programme start="20261230100000 +0100" stop="20261230120000 +0100" channel="espnpremium.cl">
+    <title lang="es">Wrexham vs. Blackburn Rovers</title>
+  </programme>
+  <programme start="20261230120000 +0100" stop="20261230130000 +0100" channel="espnpremium.cl">
+    <title lang="es">El Show de la Copa Libertadores</title>
+  </programme>
+  <programme start="20261230130000 +0100" stop="20261230140000 +0100" channel="espnpremium.cl">
+    <title lang="es">El Show de la CONMEBOL Sudamericana</title>
+  </programme>
+  <programme start="20261230140000 +0100" stop="20261230150000 +0100" channel="espnpremium.cl">
+    <title lang="es">Palmeiras vs. Estudiantes de La Plata</title>
+  </programme>
+  <programme start="20261230150000 +0100" stop="20261230160000 +0100" channel="espnpremium.cl">
+    <title lang="es">Atlético Mineiro vs. Boca Juniors</title>
+  </programme>
+  <programme start="20261230160000 +0100" stop="20261230180000 +0100" channel="espnpremium.cl">
+    <title lang="es">Southampton vs. West Ham United</title>
+  </programme>
+  <programme start="20261230180000 +0100" stop="20261230200000 +0100" channel="espnpremium.cl">
+    <title lang="es">Wrexham vs. Blackburn Rovers</title>
+  </programme>
+  <programme start="20261230200000 +0100" stop="20261230230000 +0100" channel="espnpremium.cl">
+    <title lang="es">Futbol Americano NFL</title>
+  </programme>
+  <programme start="20261230230000 +0100" stop="20261231010000 +0100" channel="espnpremium.cl">
+    <title lang="es">Southampton vs. West Ham United</title>
+  </programme>
+  <programme start="20261231010000 +0100" stop="20261231020000 +0100" channel="espnpremium.cl">
+    <title lang="es">El Show de la Copa Libertadores</title>
+  </programme>
+  <programme start="20261231020000 +0100" stop="20261231030000 +0100" channel="espnpremium.cl">
+    <title lang="es">El Show de la CONMEBOL Sudamericana</title>
+  </programme>
+  <programme start="20261231030000 +0100" stop="20261231040000 +0100" channel="espnpremium.cl">
+    <title lang="es">ESPN Compact</title>
+  </programme>
+  <programme start="20261231040000 +0100" stop="20261231080000 +0100" channel="espnpremium.cl">
+    <title lang="es">ESPN Compact</title>
+  </programme>
+  <programme start="20261231080000 +0100" stop="20261231100000 +0100" channel="espnpremium.cl">
+    <title lang="es">Wrexham vs. Blackburn Rovers</title>
+  </programme>
+  <programme start="20261231100000 +0100" stop="20261231120000 +0100" channel="espnpremium.cl">
+    <title lang="es">Palmeiras vs. Estudiantes de La Plata</title>
+  </programme>
+  <programme start="20261231120000 +0100" stop="20261231130000 +0100" channel="espnpremium.cl">
+    <title lang="es">El Show de la Copa Libertadores</title>
+  </programme>
+  <programme start="20261231130000 +0100" stop="20261231140000 +0100" channel="espnpremium.cl">
+    <title lang="es">El show de la CONMEBOL</title>
+  </programme>
+  <programme start="20261231140000 +0100" stop="20261231160000 +0100" channel="espnpremium.cl">
+    <title lang="es">UEFA Europa &amp; Conference League Magazine</title>
+  </programme>
+  <programme start="20261231160000 +0100" stop="20261231170000 +0100" channel="espnpremium.cl">
+    <title lang="es">UEFA Champions League Weekly</title>
+  </programme>
+  <programme start="20261231170000 +0100" stop="20261231180000 +0100" channel="espnpremium.cl">
+    <title lang="es">UEFA Champions League Highlights</title>
+  </programme>
+  <programme start="20261231180000 +0100" stop="20261231200000 +0100" channel="espnpremium.cl">
+    <title lang="es">Atlético Mineiro vs. Boca Juniors</title>
+  </programme>
+  <programme start="20261231200000 +0100" stop="20261231220000 +0100" channel="espnpremium.cl">
+    <title lang="es">Palmeiras vs. Estudiantes de La Plata</title>
+  </programme>
+  <programme start="20261231220000 +0100" stop="20261231230000 +0100" channel="espnpremium.cl">
+    <title lang="es">El show de la CONMEBOL</title>
+  </programme>
+  <programme start="20261231230000 +0100" stop="20261231233000 +0100" channel="espnpremium.cl">
+    <title lang="es">Rugby de Francia</title>
+  </programme>
+  <programme start="20261231233000 +0100" stop="20270101000000 +0100" channel="espnpremium.cl">
+    <title lang="es">NBA Esta noche</title>
+  </programme>
+  <programme start="20270101000000 +0100" stop="20270101010000 +0100" channel="espnpremium.cl">
+    <title lang="es">NFL Semanal</title>
+  </programme>
+  <programme start="20270101010000 +0100" stop="20270101020000 +0100" channel="espnpremium.cl">
+    <title lang="es">El Show de la Copa Libertadores</title>
+  </programme>
+  <programme start="20270101020000 +0100" stop="20270101030000 +0100" channel="espnpremium.cl">
+    <title lang="es">El show de la CONMEBOL</title>
+  </programme>
+  <programme start="20270101030000 +0100" stop="20270101040000 +0100" channel="espnpremium.cl">
+    <title lang="es">Dutch League Half Season Review</title>
+  </programme>
+  <programme start="20270101040000 +0100" stop="20270101050000 +0100" channel="espnpremium.cl">
+    <title lang="es">Atlético Mineiro vs. Boca Juniors</title>
+  </programme>
+  <programme start="20270101050000 +0100" stop="20270101060000 +0100" channel="espnpremium.cl">
+    <title lang="es">Palmeiras vs. Estudiantes de La Plata</title>
+  </programme>
+  <programme start="20270101060000 +0100" stop="20270101070000 +0100" channel="espnpremium.cl">
+    <title lang="es">El Show de la Copa Libertadores</title>
+  </programme>
+  <programme start="20270101070000 +0100" stop="20270101080000 +0100" channel="espnpremium.cl">
+    <title lang="es">El show de la CONMEBOL</title>
+  </programme>
+  <programme start="20270101080000 +0100" stop="20270101110000 +0100" channel="espnpremium.cl">
+    <title lang="es">Futbol Americano NFL</title>
+  </programme>
+  <programme start="20270101110000 +0100" stop="20270101120000 +0100" channel="espnpremium.cl">
+    <title lang="es">El Show de la CONMEBOL Sudamericana</title>
+  </programme>
+  <programme start="20270101120000 +0100" stop="20270101130000 +0100" channel="espnpremium.cl">
+    <title lang="es">El show de la CONMEBOL</title>
+  </programme>
+  <programme start="20270101130000 +0100" stop="20270101140000 +0100" channel="espnpremium.cl">
+    <title lang="es">El Show de la CONMEBOL Sudamericana</title>
+  </programme>
+  <programme start="20270101140000 +0100" stop="20270101150000 +0100" channel="espnpremium.cl">
+    <title lang="es">El show de la CONMEBOL</title>
+  </programme>
+  <programme start="20270101150000 +0100" stop="20270101160000 +0100" channel="espnpremium.cl">
+    <title lang="es">El Show de la CONMEBOL Sudamericana</title>
+  </programme>
+  <programme start="20270101160000 +0100" stop="20270101210000 +0100" channel="espnpremium.cl">
+    <title lang="es">El Show de la Copa Libertadores</title>
+  </programme>
+  <programme start="20270101210000 +0100" stop="20270101230000 +0100" channel="espnpremium.cl">
+    <title lang="es">Fútbol EFL Championship</title>
+  </programme>
+  <programme start="20270101230000 +0100" stop="20270101233000 +0100" channel="espnpremium.cl">
+    <title lang="es">El Show de la Copa Libertadores</title>
+  </programme>
+  <programme start="20270101233000 +0100" stop="20270102003000 +0100" channel="espnpremium.cl">
+    <title lang="es">UEFA Europa League Highlights</title>
+  </programme>
+  <programme start="20270102003000 +0100" stop="20270102010000 +0100" channel="espnpremium.cl">
+    <title lang="es">UEFA Champions League Weekly</title>
+  </programme>
+  <programme start="20270102010000 +0100" stop="20270102020000 +0100" channel="espnpremium.cl">
+    <title lang="es">El Show de la Copa Libertadores</title>
+  </programme>
+  <programme start="20270102020000 +0100" stop="20270102030000 +0100" channel="espnpremium.cl">
+    <title lang="es">El Show de la CONMEBOL Sudamericana</title>
+  </programme>
+  <programme start="20270102030000 +0100" stop="20270102040000 +0100" channel="espnpremium.cl">
+    <title lang="es">Fútbol EFL Championship</title>
+  </programme>
+  <programme start="20261230100000 +0100" stop="20261230120000 +0100" channel="foxsports.ar">
+    <title lang="es">Southampton vs. West Ham Utd. - Championship</title>
+  </programme>
+  <programme start="20261230120000 +0100" stop="20261230143000 +0100" channel="foxsports.ar">
+    <title lang="es">Fórmula 1 - Gran Premio de Italia, Monza</title>
+  </programme>
+  <programme start="20261230143000 +0100" stop="20261230163000 +0100" channel="foxsports.ar">
+    <title lang="es">Fórmula 1 - Gran Premio de España, Madring</title>
+  </programme>
+  <programme start="20261230163000 +0100" stop="20261230170000 +0100" channel="foxsports.ar">
+    <title lang="es">El show de la UEFA Champions League</title>
+  </programme>
+  <programme start="20261230170000 +0100" stop="20261230190000 +0100" channel="foxsports.ar">
+    <title lang="es">Barcelona vs. Manchester City - Champions League</title>
+  </programme>
+  <programme start="20261230190000 +0100" stop="20261230210000 +0100" channel="foxsports.ar">
+    <title lang="es">Liverpool vs. FC Porto - Champions League</title>
+  </programme>
+  <programme start="20261230210000 +0100" stop="20261230220000 +0100" channel="foxsports.ar">
+    <title lang="es">Máxima velocidad</title>
+  </programme>
+  <programme start="20261230220000 +0100" stop="20261231000000 +0100" channel="foxsports.ar">
+    <title lang="es">Betis vs. Como - Champions League</title>
+  </programme>
+  <programme start="20261231000000 +0100" stop="20261231010000 +0100" channel="foxsports.ar">
+    <title lang="es">Ojo el caño - Especial Fin de año</title>
+  </programme>
+  <programme start="20261231010000 +0100" stop="20261231013000 +0100" channel="foxsports.ar">
+    <title lang="es">El show de la Copa Libertadores</title>
+  </programme>
+  <programme start="20261231013000 +0100" stop="20261231040000 +0100" channel="foxsports.ar">
+    <title lang="es">Fórmula 1 - Gran Premio de Italia, Monza</title>
+  </programme>
+  <programme start="20261231040000 +0100" stop="20261231050000 +0100" channel="foxsports.ar">
+    <title lang="es">Fórmula 1 - Gran Premio de España, Madring (continuación)</title>
+  </programme>
+  <programme start="20261231050000 +0100" stop="20261231060000 +0100" channel="foxsports.ar">
+    <title lang="es">Ojo el caño - Especial Fin de año</title>
+  </programme>
+  <programme start="20261231060000 +0100" stop="20261231080000 +0100" channel="foxsports.ar">
+    <title lang="es">Betis vs. Como - Champions League</title>
+  </programme>
+  <programme start="20261231080000 +0100" stop="20261231100000 +0100" channel="foxsports.ar">
+    <title lang="es">Fórmula 1 - Gran Premio de Azerbaiyán, Bakú</title>
+  </programme>
+  <programme start="20261231190000 +0100" stop="20261231200000 +0100" channel="foxsports.ar">
+    <title lang="es">Máxima velocidad</title>
+  </programme>
+  <programme start="20261231200000 +0100" stop="20261231210000 +0100" channel="foxsports.ar">
+    <title lang="es">Ojo el caño - Especial Fin de año</title>
+  </programme>
+  <programme start="20270101173000 +0100" stop="20270101183000 +0100" channel="foxsports.ar">
+    <title lang="es">Ojo el caño - Especial Fin de año</title>
+  </programme>
+  <programme start="20261230130000 +0100" stop="20261230140000 +0100" channel="foxsports.mx">
+    <title lang="es">Noticiero</title>
+  </programme>
+  <programme start="20261230140000 +0100" stop="20261230150000 +0100" channel="foxsports.mx">
+    <title lang="es">Debate</title>
+  </programme>
+  <programme start="20261230150000 +0100" stop="20261230153000 +0100" channel="foxsports.mx">
+    <title lang="es">The Outdoor Sports Show</title>
+  </programme>
+  <programme start="20261230153000 +0100" stop="20261230155000 +0100" channel="foxsports.mx">
+    <title lang="es">Round 14</title>
+  </programme>
+  <programme start="20261230155000 +0100" stop="20261230183000 +0100" channel="foxsports.mx">
+    <title lang="es">Breogán vs. Leyma Coruña</title>
+  </programme>
+  <programme start="20261230183000 +0100" stop="20261230190000 +0100" channel="foxsports.mx">
+    <title lang="es">Beijing Masters Especial Ecuestre</title>
+  </programme>
+  <programme start="20261230190000 +0100" stop="20261230200000 +0100" channel="foxsports.mx">
+    <title lang="es">Especial Lo mejor del año 2026</title>
+  </programme>
+  <programme start="20261230200000 +0100" stop="20261230210000 +0100" channel="foxsports.mx">
+    <title lang="es">Especial Lo mejor del año 2026</title>
+  </programme>
+  <programme start="20261230210000 +0100" stop="20261230220000 +0100" channel="foxsports.mx">
+    <title lang="es">Análisis periodístico</title>
+  </programme>
+  <programme start="20261230220000 +0100" stop="20261230230000 +0100" channel="foxsports.mx">
+    <title lang="es">Noticiero</title>
+  </programme>
+  <programme start="20261230230000 +0100" stop="20261231000000 +0100" channel="foxsports.mx">
+    <title lang="es">Money Line Show</title>
+  </programme>
+  <programme start="20261231000000 +0100" stop="20261231010000 +0100" channel="foxsports.mx">
+    <title lang="es">Análisis periodístico</title>
+  </programme>
+  <programme start="20261231010000 +0100" stop="20261231013000 +0100" channel="foxsports.mx">
+    <title lang="es">Gearing Up</title>
+  </programme>
+  <programme start="20261231013000 +0100" stop="20261231020000 +0100" channel="foxsports.mx">
+    <title lang="es">Gearing Up</title>
+  </programme>
+  <programme start="20261231020000 +0100" stop="20261231030000 +0100" channel="foxsports.mx">
+    <title lang="es">+90</title>
+  </programme>
+  <programme start="20261231030000 +0100" stop="20261231040000 +0100" channel="foxsports.mx">
+    <title lang="es">Noticiero</title>
+  </programme>
+  <programme start="20261231040000 +0100" stop="20261231050000 +0100" channel="foxsports.mx">
+    <title lang="es">Debate</title>
+  </programme>
+  <programme start="20261231050000 +0100" stop="20261231060000 +0100" channel="foxsports.mx">
+    <title lang="es">Noticiero</title>
+  </programme>
+  <programme start="20261231060000 +0100" stop="20261231070000 +0100" channel="foxsports.mx">
+    <title lang="es">Especial Lo mejor del año 2026</title>
+  </programme>
+  <programme start="20261231070000 +0100" stop="20261231073000 +0100" channel="foxsports.mx">
+    <title lang="es">Gearing Up</title>
+  </programme>
+  <programme start="20261231073000 +0100" stop="20261231080000 +0100" channel="foxsports.mx">
+    <title lang="es">Gearing Up</title>
+  </programme>
+  <programme start="20261231080000 +0100" stop="20261231090000 +0100" channel="foxsports.mx">
+    <title lang="es">Debate</title>
+  </programme>
+  <programme start="20261231090000 +0100" stop="20261231100000 +0100" channel="foxsports.mx">
+    <title lang="es">Noticiero</title>
+  </programme>
+  <programme start="20261231100000 +0100" stop="20261231110000 +0100" channel="foxsports.mx">
+    <title lang="es">Debate</title>
+  </programme>
+  <programme start="20261231110000 +0100" stop="20261231120000 +0100" channel="foxsports.mx">
+    <title lang="es">Noticiero</title>
+  </programme>
+  <programme start="20261231120000 +0100" stop="20261231123000 +0100" channel="foxsports.mx">
+    <title lang="es">Gearing Up</title>
+  </programme>
+  <programme start="20261231123000 +0100" stop="20261231130000 +0100" channel="foxsports.mx">
+    <title lang="es">Gearing Up</title>
+  </programme>
+  <programme start="20261231130000 +0100" stop="20261231140000 +0100" channel="foxsports.mx">
+    <title lang="es">Noticiero</title>
+  </programme>
+  <programme start="20261231140000 +0100" stop="20261231150000 +0100" channel="foxsports.mx">
+    <title lang="es">Debate</title>
+  </programme>
+  <programme start="20261231150000 +0100" stop="20261231160000 +0100" channel="foxsports.mx">
+    <title lang="es">CMLL Retro</title>
+  </programme>
+  <programme start="20261231160000 +0100" stop="20261231180000 +0100" channel="foxsports.mx">
+    <title lang="es">All Elite Wrestling: Collision</title>
+  </programme>
+  <programme start="20261231180000 +0100" stop="20261231200000 +0100" channel="foxsports.mx">
+    <title lang="es">All Elite Wrestling: Dynamite</title>
+  </programme>
+  <programme start="20261231200000 +0100" stop="20261231210000 +0100" channel="foxsports.mx">
+    <title lang="es">+90</title>
+  </programme>
+  <programme start="20261231210000 +0100" stop="20261231220000 +0100" channel="foxsports.mx">
+    <title lang="es">Análisis periodístico</title>
+  </programme>
+  <programme start="20261231220000 +0100" stop="20261231230000 +0100" channel="foxsports.mx">
+    <title lang="es">Noticiero</title>
+  </programme>
+  <programme start="20261231230000 +0100" stop="20270101000000 +0100" channel="foxsports.mx">
+    <title lang="es">Money Line Show</title>
+  </programme>
+  <programme start="20270101000000 +0100" stop="20270101010000 +0100" channel="foxsports.mx">
+    <title lang="es">Análisis periodístico</title>
+  </programme>
+  <programme start="20270101010000 +0100" stop="20270101013000 +0100" channel="foxsports.mx">
+    <title lang="es">Gearing Up</title>
+  </programme>
+  <programme start="20270101013000 +0100" stop="20270101020000 +0100" channel="foxsports.mx">
+    <title lang="es">Gearing Up</title>
+  </programme>
+  <programme start="20270101020000 +0100" stop="20270101030000 +0100" channel="foxsports.mx">
+    <title lang="es">Especial Lo mejor del año 2026</title>
+  </programme>
+  <programme start="20270101030000 +0100" stop="20270101040000 +0100" channel="foxsports.mx">
+    <title lang="es">Noticiero</title>
+  </programme>
+  <programme start="20270101040000 +0100" stop="20270101050000 +0100" channel="foxsports.mx">
+    <title lang="es">Debate</title>
+  </programme>
+  <programme start="20270101050000 +0100" stop="20270101060000 +0100" channel="foxsports.mx">
+    <title lang="es">Noticiero</title>
+  </programme>
+  <programme start="20270101060000 +0100" stop="20270101070000 +0100" channel="foxsports.mx">
+    <title lang="es">Especial Lo mejor del año 2026</title>
+  </programme>
+  <programme start="20270101070000 +0100" stop="20270101073000 +0100" channel="foxsports.mx">
+    <title lang="es">Gearing Up</title>
+  </programme>
+  <programme start="20270101073000 +0100" stop="20270101080000 +0100" channel="foxsports.mx">
+    <title lang="es">Gearing Up</title>
+  </programme>
+  <programme start="20270101080000 +0100" stop="20270101090000 +0100" channel="foxsports.mx">
+    <title lang="es">Debate</title>
+  </programme>
+  <programme start="20270101090000 +0100" stop="20270101100000 +0100" channel="foxsports.mx">
+    <title lang="es">Noticiero</title>
+  </programme>
+  <programme start="20270101100000 +0100" stop="20270101110000 +0100" channel="foxsports.mx">
+    <title lang="es">Debate</title>
+  </programme>
+  <programme start="20270101110000 +0100" stop="20270101120000 +0100" channel="foxsports.mx">
+    <title lang="es">Noticiero</title>
+  </programme>
+  <programme start="20270101120000 +0100" stop="20270101123000 +0100" channel="foxsports.mx">
+    <title lang="es">Gearing Up</title>
+  </programme>
+  <programme start="20270101123000 +0100" stop="20270101130000 +0100" channel="foxsports.mx">
+    <title lang="es">Gearing Up</title>
+  </programme>
+  <programme start="20270101220000 +0100" stop="20270101230000 +0100" channel="foxsports.mx">
+    <title lang="es">Especial Lo mejor del año 2026</title>
+  </programme>
+  <programme start="20261230060000 +0100" stop="20261230063000 +0100" channel="foxsports2.ar">
+    <title lang="es">Leyendas del rugby</title>
+  </programme>
+  <programme start="20261230063000 +0100" stop="20261230070000 +0100" channel="foxsports2.ar">
+    <title lang="es">Leyendas del rugby</title>
+  </programme>
+  <programme start="20261230070000 +0100" stop="20261230073000 +0100" channel="foxsports2.ar">
+    <title lang="es">Leyendas del rugby</title>
+  </programme>
+  <programme start="20261230073000 +0100" stop="20261230093000 +0100" channel="foxsports2.ar">
+    <title lang="es">WTT Champions Chongqing - Finales femenina y masculina</title>
+  </programme>
+  <programme start="20261230130000 +0100" stop="20261230140000 +0100" channel="foxsports2.mx">
+    <title lang="es">Especial Lo mejor del año 2026</title>
+  </programme>
+  <programme start="20261230140000 +0100" stop="20261230150000 +0100" channel="foxsports2.mx">
+    <title lang="es">Faultless</title>
+  </programme>
+  <programme start="20261230150000 +0100" stop="20261230153000 +0100" channel="foxsports2.mx">
+    <title lang="es">Gearing Up</title>
+  </programme>
+  <programme start="20261230153000 +0100" stop="20261230160000 +0100" channel="foxsports2.mx">
+    <title lang="es">The Outdoor Sports Show</title>
+  </programme>
+  <programme start="20261230160000 +0100" stop="20261230183000 +0100" channel="foxsports2.mx">
+    <title lang="es">San Diego Sockers vs. St. Louis Ambush</title>
+  </programme>
+  <programme start="20261230183000 +0100" stop="20261230185000 +0100" channel="foxsports2.mx">
+    <title lang="es">Round 13</title>
+  </programme>
+  <programme start="20261230185000 +0100" stop="20261230213000 +0100" channel="foxsports2.mx">
+    <title lang="es">Unicaja vs. Obradoiro</title>
+  </programme>
+  <programme start="20261230213000 +0100" stop="20261230220000 +0100" channel="foxsports2.mx">
+    <title lang="es">Asia (FIBA Highlights)</title>
+  </programme>
+  <programme start="20261230220000 +0100" stop="20261231000000 +0100" channel="foxsports2.mx">
+    <title lang="es">All Elite Wrestling: Collision</title>
+  </programme>
+  <programme start="20261231000000 +0100" stop="20261231023000 +0100" channel="foxsports2.mx">
+    <title lang="es">St. Louis Ambush vs. Kansas City Comets</title>
+  </programme>
+  <programme start="20261231023000 +0100" stop="20261231033000 +0100" channel="foxsports2.mx">
+    <title lang="es">CMLL Retro</title>
+  </programme>
+  <programme start="20261231033000 +0100" stop="20261231040000 +0100" channel="foxsports2.mx">
+    <title lang="es">Especiales Lo mejor del año 2026, Parte 1 (Fox Fight Club)</title>
+  </programme>
+  <programme start="20261231040000 +0100" stop="20261231050000 +0100" channel="foxsports2.mx">
+    <title lang="es">Especial Lo mejor del año 2026</title>
+  </programme>
+  <programme start="20261231050000 +0100" stop="20261231070000 +0100" channel="foxsports2.mx">
+    <title lang="es">All Elite Wrestling: Dynamite</title>
+  </programme>
+  <programme start="20261231070000 +0100" stop="20261231080000 +0100" channel="foxsports2.mx">
+    <title lang="es">CMLL Retro</title>
+  </programme>
+  <programme start="20261231080000 +0100" stop="20261231090000 +0100" channel="foxsports2.mx">
+    <title lang="es">+90</title>
+  </programme>
+  <programme start="20261231090000 +0100" stop="20261231113000 +0100" channel="foxsports2.mx">
+    <title lang="es">Empire Strykers vs. San Diego Sockers</title>
+  </programme>
+  <programme start="20261231113000 +0100" stop="20261231120000 +0100" channel="foxsports2.mx">
+    <title lang="es">Europe (FIBA Highlights)</title>
+  </programme>
+  <programme start="20261231120000 +0100" stop="20261231130000 +0100" channel="foxsports2.mx">
+    <title lang="es">Faultless</title>
+  </programme>
+  <programme start="20261231130000 +0100" stop="20261231140000 +0100" channel="foxsports2.mx">
+    <title lang="es">+90</title>
+  </programme>
+  <programme start="20261231140000 +0100" stop="20261231150000 +0100" channel="foxsports2.mx">
+    <title lang="es">Faultless</title>
+  </programme>
+  <programme start="20261231150000 +0100" stop="20261231153000 +0100" channel="foxsports2.mx">
+    <title lang="es">Gearing Up</title>
+  </programme>
+  <programme start="20261231153000 +0100" stop="20261231160000 +0100" channel="foxsports2.mx">
+    <title lang="es">The Outdoor Sports Show</title>
+  </programme>
+  <programme start="20261231160000 +0100" stop="20261231183000 +0100" channel="foxsports2.mx">
+    <title lang="es">Empire Strykers vs. San Diego Sockers</title>
+  </programme>
+  <programme start="20261231183000 +0100" stop="20261231190000 +0100" channel="foxsports2.mx">
+    <title lang="es">Highlights Kumho FIA TCR World Tour</title>
+  </programme>
+  <programme start="20261231190000 +0100" stop="20261231200000 +0100" channel="foxsports2.mx">
+    <title lang="es">CMLL Retro</title>
+  </programme>
+  <programme start="20261231200000 +0100" stop="20261231223000 +0100" channel="foxsports2.mx">
+    <title lang="es">San Diego Sockers vs. Milwaukee Wave</title>
+  </programme>
+  <programme start="20261231223000 +0100" stop="20270101010000 +0100" channel="foxsports2.mx">
+    <title lang="es">Viernes espectacular (CMLL)</title>
+  </programme>
+  <programme start="20270101010000 +0100" stop="20270101033000 +0100" channel="foxsports2.mx">
+    <title lang="es">Breogán vs. Leyma Coruña</title>
+  </programme>
+  <programme start="20270101033000 +0100" stop="20270101040000 +0100" channel="foxsports2.mx">
+    <title lang="es">Américas Qualifiers (FIBA Highlights)</title>
+  </programme>
+  <programme start="20270101040000 +0100" stop="20270101070000 +0100" channel="foxsports2.mx">
+    <title lang="es">Lux Challenge 64</title>
+  </programme>
+  <programme start="20270101070000 +0100" stop="20270101080000 +0100" channel="foxsports2.mx">
+    <title lang="es">CMLL Retro</title>
+  </programme>
+  <programme start="20270101080000 +0100" stop="20270101090000 +0100" channel="foxsports2.mx">
+    <title lang="es">Especial lo mejor del Apertura 2026</title>
+  </programme>
+  <programme start="20270101090000 +0100" stop="20270101113000 +0100" channel="foxsports2.mx">
+    <title lang="es">St. Louis Ambush vs. Kansas City Comets</title>
+  </programme>
+  <programme start="20270101113000 +0100" stop="20270101120000 +0100" channel="foxsports2.mx">
+    <title lang="es">Américas Qualifiers</title>
+  </programme>
+  <programme start="20270101120000 +0100" stop="20270101130000 +0100" channel="foxsports2.mx">
+    <title lang="es">Faultless</title>
+  </programme>
+  <programme start="20270102010000 +0100" stop="20270102020000 +0100" channel="foxsports2.mx">
+    <title lang="es">Especial Lo mejor del año 2026</title>
+  </programme>
+  <programme start="20261230100000 +0100" stop="20261230140000 +0100" channel="foxsports3.ar">
+    <title lang="es">Red Bull - Cerro abajo</title>
+  </programme>
+  <programme start="20261230140000 +0100" stop="20261230160000 +0100" channel="foxsports3.ar">
+    <title lang="es">Red Bull Drift Masters - Circuito del Jarama, Madrid</title>
+  </programme>
+  <programme start="20261230160000 +0100" stop="20261230170000 +0100" channel="foxsports3.ar">
+    <title lang="es">Lady fierros</title>
+  </programme>
+  <programme start="20261230170000 +0100" stop="20261230180000 +0100" channel="foxsports3.ar">
+    <title lang="es">Media cancha</title>
+  </programme>
+  <programme start="20261230180000 +0100" stop="20261230190000 +0100" channel="foxsports3.ar">
+    <title lang="es">Marketing registrado</title>
+  </programme>
+  <programme start="20261230190000 +0100" stop="20261230200000 +0100" channel="foxsports3.ar">
+    <title lang="es">Red Bull Aconcagua: A New Chance</title>
+  </programme>
+  <programme start="20261230200000 +0100" stop="20261231010000 +0100" channel="foxsports3.ar">
+    <title lang="es">Circuito ROTAX</title>
+  </programme>
+  <programme start="20261231010000 +0100" stop="20261231020000 +0100" channel="foxsports3.ar">
+    <title lang="es">Red Bull Adventure: Jaan Roose - Life On the Line</title>
+  </programme>
+  <programme start="20261231020000 +0100" stop="20261231040000 +0100" channel="foxsports3.ar">
+    <title lang="es">Sim Racer - Fecha 16</title>
+  </programme>
+  <programme start="20261231040000 +0100" stop="20261231060000 +0100" channel="foxsports3.ar">
+    <title lang="es">Sim Racer - Fecha 17</title>
+  </programme>
+  <programme start="20261231060000 +0100" stop="20261231080000 +0100" channel="foxsports3.ar">
+    <title lang="es">Red Bull MotoGP Rookies Cup - Fecha 1</title>
+  </programme>
+  <programme start="20261231080000 +0100" stop="20261231100000 +0100" channel="foxsports3.ar">
+    <title lang="es">Red Bull MotoGP Rookies Cup - Fecha 2</title>
+  </programme>
+  <programme start="20261230135800 +0100" stop="20261230155600 +0100" channel="foxsports3.mx">
+    <title lang="es">Nations Championship 2026</title>
+  </programme>
+  <programme start="20261230155600 +0100" stop="20261230175400 +0100" channel="foxsports3.mx">
+    <title lang="es">Nations Championship 2026</title>
+  </programme>
+  <programme start="20261230175400 +0100" stop="20261230195000 +0100" channel="foxsports3.mx">
+    <title lang="es">Francia vs. Sudáfrica (Rugby Sub-20)</title>
+  </programme>
+  <programme start="20261230195000 +0100" stop="20261230202000 +0100" channel="foxsports3.mx">
+    <title lang="es">FIM Road Racing Highlights</title>
+  </programme>
+  <programme start="20261230202000 +0100" stop="20261230223000 +0100" channel="foxsports3.mx">
+    <title lang="es">Fulham vs. Arsenal</title>
+  </programme>
+  <programme start="20261230223000 +0100" stop="20261230230000 +0100" channel="foxsports3.mx">
+    <title lang="es">Vuelta a España</title>
+  </programme>
+  <programme start="20261230230000 +0100" stop="20261231000000 +0100" channel="foxsports3.mx">
+    <title lang="es">ESPN Compact</title>
+  </programme>
+  <programme start="20261231000000 +0100" stop="20261231023000 +0100" channel="foxsports3.mx">
+    <title lang="es">All Elite Wrestling: Dynamite</title>
+  </programme>
+  <programme start="20261231130000 +0100" stop="20261231150000 +0100" channel="foxsports3.mx">
+    <title lang="es">All Elite Wrestling: Collision</title>
+  </programme>
+  <programme start="20261231150000 +0100" stop="20261231160000 +0100" channel="foxsports3.mx">
+    <title lang="es">Faultless</title>
+  </programme>
+  <programme start="20261231160000 +0100" stop="20261231190000 +0100" channel="foxsports3.mx">
+    <title lang="es">Vol. 20 (Legacy Fight League)</title>
+  </programme>
+  <programme start="20261231190000 +0100" stop="20261231193000 +0100" channel="foxsports3.mx">
+    <title lang="es">Beijing Masters Especial Ecuestre</title>
+  </programme>
+  <programme start="20261231193000 +0100" stop="20261231200000 +0100" channel="foxsports3.mx">
+    <title lang="es">Américas Qualifiers (FIBA Highlights)</title>
+  </programme>
+  <programme start="20261231200000 +0100" stop="20261231210000 +0100" channel="foxsports3.mx">
+    <title lang="es">CMLL Retro</title>
+  </programme>
+  <programme start="20261231210000 +0100" stop="20261231213000 +0100" channel="foxsports3.mx">
+    <title lang="es">Especiales Lo mejor del año 2026, Parte 1</title>
+  </programme>
+  <programme start="20261231213000 +0100" stop="20261231214400 +0100" channel="foxsports3.mx">
+    <title lang="es">Round 14</title>
+  </programme>
+  <programme start="20261231214400 +0100" stop="20261231224400 +0100" channel="foxsports3.mx">
+    <title lang="es">Faultless</title>
+  </programme>
+  <programme start="20261231224400 +0100" stop="20261231230000 +0100" channel="foxsports3.mx">
+    <title lang="es">Round 14</title>
+  </programme>
+  <programme start="20261231230000 +0100" stop="20261231233000 +0100" channel="foxsports3.mx">
+    <title lang="es">Juegos Mediterráneos</title>
+  </programme>
+  <programme start="20261231233000 +0100" stop="20270101000000 +0100" channel="foxsports3.mx">
+    <title lang="es">Juegos Mediterráneos</title>
+  </programme>
+  <programme start="20270101000000 +0100" stop="20270101020000 +0100" channel="foxsports3.mx">
+    <title lang="es">All Elite Wrestling: Collision</title>
+  </programme>
+  <programme start="20270101020000 +0100" stop="20270101023000 +0100" channel="foxsports3.mx">
+    <title lang="es">Vol. 20 After Show Legacy</title>
+  </programme>
+  <programme start="20270101023000 +0100" stop="20270101030000 +0100" channel="foxsports3.mx">
+    <title lang="es">Especiales Lo mejor del año 2026, Parte 1</title>
+  </programme>
+  <programme start="20270101030000 +0100" stop="20270101033000 +0100" channel="foxsports3.mx">
+    <title lang="es">Gearing Up</title>
+  </programme>
+  <programme start="20270101033000 +0100" stop="20270101040000 +0100" channel="foxsports3.mx">
+    <title lang="es">Gearing Up</title>
+  </programme>
+  <programme start="20270101040000 +0100" stop="20270101050000 +0100" channel="foxsports3.mx">
+    <title lang="es">Faultless</title>
+  </programme>
+  <programme start="20270101050000 +0100" stop="20270101073000 +0100" channel="foxsports3.mx">
+    <title lang="es">St. Louis Ambush vs. Kansas City Comets</title>
+  </programme>
+  <programme start="20270101073000 +0100" stop="20270101080000 +0100" channel="foxsports3.mx">
+    <title lang="es">Beijing Masters Especial Ecuestre</title>
+  </programme>
+  <programme start="20270101080000 +0100" stop="20270101083000 +0100" channel="foxsports3.mx">
+    <title lang="es">Bike Odyssey</title>
+  </programme>
+  <programme start="20270101083000 +0100" stop="20270101110000 +0100" channel="foxsports3.mx">
+    <title lang="es">Unicaja vs. Obradoiro</title>
+  </programme>
+  <programme start="20270101110000 +0100" stop="20270101113000 +0100" channel="foxsports3.mx">
+    <title lang="es">Gearing Up</title>
+  </programme>
+  <programme start="20270101113000 +0100" stop="20270101120000 +0100" channel="foxsports3.mx">
+    <title lang="es">Gearing Up</title>
+  </programme>
+  <programme start="20270101120000 +0100" stop="20270101130000 +0100" channel="foxsports3.mx">
+    <title lang="es">Noticiero</title>
+  </programme>
+  <programme start="20261230040000 +0100" stop="20261230050500 +0100" channel="foxsportspremium.ar">
+    <title lang="es">Huracán vs. Racing Club (continuación)</title>
+  </programme>
+  <programme start="20261230050500 +0100" stop="20261230065500 +0100" channel="foxsportspremium.ar">
+    <title lang="es">Instituto vs. Talleres (Cba.)</title>
+  </programme>
+  <programme start="20261230065500 +0100" stop="20261230084500 +0100" channel="foxsportspremium.ar">
+    <title lang="es">Boca Juniors vs. Unión</title>
+  </programme>
+  <programme start="20261230084500 +0100" stop="20261230085000 +0100" channel="foxsportspremium.ar">
+    <title lang="es">Resumen LPF - Final</title>
+  </programme>
+  <programme start="20261231024000 +0100" stop="20261231033500 +0100" channel="foxsportspremium.ar">
+    <title lang="es">River Plate vs. Rosario Central - Final, resumen</title>
+  </programme>
+  <programme start="20261231230000 +0100" stop="20261231235500 +0100" channel="foxsportspremium.ar">
+    <title lang="es">River Plate vs. Rosario Central - Final, resumen</title>
+  </programme>
+  <programme start="20261230040000 +0100" stop="20261230045000 +0100" channel="tntsports.ar">
+    <title lang="es">Especiales TNT Sports (continuación)</title>
+  </programme>
+  <programme start="20261230045000 +0100" stop="20261230050000 +0100" channel="tntsports.ar">
+    <title lang="es">FIFA World Cup Unseen</title>
+  </programme>
+  <programme start="20261230050000 +0100" stop="20261230065000 +0100" channel="tntsports.ar">
+    <title lang="es">Instituto vs. Huracán</title>
+  </programme>
+  <programme start="20261230065000 +0100" stop="20261230084000 +0100" channel="tntsports.ar">
+    <title lang="es">Rosario Central vs. Gimnasia y Esgrima (M)</title>
+  </programme>
+  <programme start="20261230100000 +0100" stop="20261230113000 +0100" channel="tntsports.cl">
+    <title lang="es">Pelota parada</title>
+  </programme>
+  <programme start="20261230193000 +0100" stop="20261230210000 +0100" channel="tntsports.cl">
+    <title lang="es">Pelota parada</title>
+  </programme>
+  <programme start="20261231082500 +0100" stop="20261231100000 +0100" channel="tntsports.cl">
+    <title lang="es">Pelota parada</title>
+  </programme>
+  <programme start="20261231100000 +0100" stop="20261231113000 +0100" channel="tntsports.cl">
+    <title lang="es">Pelota parada</title>
+  </programme>
+  <programme start="20261231193000 +0100" stop="20261231210000 +0100" channel="tntsports.cl">
+    <title lang="es">Pelota parada</title>
+  </programme>
+  <programme start="20270101083000 +0100" stop="20270101100000 +0100" channel="tntsports.cl">
+    <title lang="es">Pelota parada</title>
+  </programme>
+  <programme start="20270101193000 +0100" stop="20270101210000 +0100" channel="tntsports.cl">
+    <title lang="es">Pelota parada</title>
+  </programme>
+  <programme start="20261230100000 +0100" stop="20261230133000 +0100" channel="tycsports.ar">
+    <title lang="es">Sportia</title>
+  </programme>
+  <programme start="20261230133000 +0100" stop="20261230153000 +0100" channel="tycsports.ar">
+    <title lang="es">Argentina vs. Egipto - Octavos de final, Mundial 2026</title>
+  </programme>
+  <programme start="20261230153000 +0100" stop="20261230180000 +0100" channel="tycsports.ar">
+    <title lang="es">Sportia</title>
+  </programme>
+  <programme start="20261230180000 +0100" stop="20261230210000 +0100" channel="tycsports.ar">
+    <title lang="es">Argentina vs. Suiza - Cuartos de final, Mundial 2026</title>
+  </programme>
+  <programme start="20261230210000 +0100" stop="20261230230000 +0100" channel="tycsports.ar">
+    <title lang="es">Sportia</title>
+  </programme>
+  <programme start="20261230230000 +0100" stop="20261231000000 +0100" channel="tycsports.ar">
+    <title lang="es">La noche de TyC Sports - Ariel Holan / Rubén Insúa / Claudio Ubeda</title>
+  </programme>
+  <programme start="20261231000000 +0100" stop="20261231040000 +0100" channel="tycsports.ar">
+    <title lang="es">Sportia</title>
+  </programme>
+  <programme start="20261231040000 +0100" stop="20261231070000 +0100" channel="tycsports.ar">
+    <title lang="es">Sportia</title>
+  </programme>
+  <programme start="20261231070000 +0100" stop="20261231090000 +0100" channel="tycsports.ar">
+    <title lang="es">Paraguay vs. Francia - Octavos de final, Mundial 2026</title>
+  </programme>
+  <programme start="20261231090000 +0100" stop="20261231100000 +0100" channel="tycsports.ar">
+    <title lang="es">Sportia</title>
+  </programme>
+  <programme start="20270101000000 +0100" stop="20270101040000 +0100" channel="tycsports.ar">
+    <title lang="es">Argentina vs. Francia - Final Qatar 2022</title>
+  </programme>
+  <programme start="20270101040000 +0100" stop="20270101220000 +0100" channel="tycsports.ar">
+    <title lang="es">Maratón de goles: 1994-2025 - Los especiales de TyC Sports</title>
+  </programme>
+  <programme start="20270101220000 +0100" stop="20270102000000 +0100" channel="tycsports.ar">
+    <title lang="es">El programa de Lavecchia</title>
+  </programme>
+  <programme start="20270102000000 +0100" stop="20270102013000 +0100" channel="tycsports.ar">
+    <title lang="es">La batalla de Lusail: Argentina vs. Países Bajos, Qatar 2022</title>
+  </programme>
+  <programme start="20270102013000 +0100" stop="20270102023000 +0100" channel="tycsports.ar">
+    <title lang="es">Líbero vs. Cristian Traverso / Lucas Pratto</title>
+  </programme>
+  <programme start="20270102023000 +0100" stop="20270102040000 +0100" channel="tycsports.ar">
+    <title lang="es">Hay equipo vs. La juntada de los artistas</title>
+  </programme>
+</tv>
