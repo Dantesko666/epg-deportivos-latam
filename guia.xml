@@ -2,93 +2,123 @@
 <tv generator-info-name="Guia EPG deportivos Latam (prueba)">
   <channel id="espn.mx">
     <display-name lang="es">ESPN MX</display-name>
+    <icon src="https://commons.wikimedia.org/wiki/Special:FilePath/ESPN_wordmark.svg?width=512"/>
   </channel>
   <channel id="espn2.mx">
     <display-name lang="es">ESPN 2 MX</display-name>
+    <icon src="https://commons.wikimedia.org/wiki/Special:FilePath/ESPN2_logo.svg?width=512"/>
   </channel>
   <channel id="espn3.mx">
     <display-name lang="es">ESPN 3 MX</display-name>
+    <icon src="https://commons.wikimedia.org/wiki/Special:FilePath/ESPN3_logo.svg?width=512"/>
   </channel>
   <channel id="espn4.mx">
     <display-name lang="es">ESPN 4 MX</display-name>
+    <icon src="https://commons.wikimedia.org/wiki/Special:FilePath/ESPN_4_logo.svg?width=512"/>
   </channel>
   <channel id="foxsports.mx">
     <display-name lang="es">Fox Sports MX</display-name>
+    <icon src="https://commons.wikimedia.org/wiki/Special:FilePath/FOX_Sports_logo.svg?width=512"/>
   </channel>
   <channel id="foxsports2.mx">
     <display-name lang="es">Fox Sports 2 MX</display-name>
+    <icon src="https://commons.wikimedia.org/wiki/Special:FilePath/Fox_sports_2_logo.svg?width=512"/>
   </channel>
   <channel id="foxsports3.mx">
     <display-name lang="es">Fox Sports 3 MX</display-name>
+    <icon src="https://commons.wikimedia.org/wiki/Special:FilePath/Fox_sports_3_logo.svg?width=512"/>
   </channel>
   <channel id="foxsportspremium.mx">
     <display-name lang="es">Fox Sports Premium MX</display-name>
+    <icon src="https://commons.wikimedia.org/wiki/Special:FilePath/Fox_sports_premium_mx.png?width=512"/>
   </channel>
   <channel id="espn.ar">
     <display-name lang="es">ESPN AR</display-name>
+    <icon src="https://commons.wikimedia.org/wiki/Special:FilePath/ESPN_wordmark.svg?width=512"/>
   </channel>
   <channel id="espn2.ar">
     <display-name lang="es">ESPN 2 AR</display-name>
+    <icon src="https://commons.wikimedia.org/wiki/Special:FilePath/ESPN2_logo.svg?width=512"/>
   </channel>
   <channel id="espn3.ar">
     <display-name lang="es">ESPN 3 AR</display-name>
+    <icon src="https://commons.wikimedia.org/wiki/Special:FilePath/ESPN3_logo.svg?width=512"/>
   </channel>
   <channel id="espn4.ar">
     <display-name lang="es">ESPN 4 AR</display-name>
+    <icon src="https://commons.wikimedia.org/wiki/Special:FilePath/ESPN_4_logo.svg?width=512"/>
   </channel>
   <channel id="espnpremium.ar">
     <display-name lang="es">ESPN Premium AR</display-name>
+    <icon src="https://commons.wikimedia.org/wiki/Special:FilePath/ESPN_Premium_logo.svg?width=512"/>
   </channel>
   <channel id="foxsports.ar">
     <display-name lang="es">Fox Sports AR</display-name>
+    <icon src="https://commons.wikimedia.org/wiki/Special:FilePath/FOX_Sports_logo.svg?width=512"/>
   </channel>
   <channel id="foxsports2.ar">
     <display-name lang="es">Fox Sports 2 AR</display-name>
+    <icon src="https://commons.wikimedia.org/wiki/Special:FilePath/Fox_sports_2_logo.svg?width=512"/>
   </channel>
   <channel id="foxsports3.ar">
     <display-name lang="es">Fox Sports 3 AR</display-name>
+    <icon src="https://commons.wikimedia.org/wiki/Special:FilePath/Fox_sports_3_logo.svg?width=512"/>
   </channel>
   <channel id="foxsportspremium.ar">
     <display-name lang="es">Fox Sports Premium AR</display-name>
+    <icon src="https://commons.wikimedia.org/wiki/Special:FilePath/Fox_Sports_Premium_Argentina_2019.png?width=512"/>
   </channel>
   <channel id="tycsports.ar">
     <display-name lang="es">TyC Sports AR</display-name>
+    <icon src="https://commons.wikimedia.org/wiki/Special:FilePath/TyC_Sports_Logo.svg?width=512"/>
   </channel>
   <channel id="tntsports.ar">
     <display-name lang="es">TNT Sports AR</display-name>
+    <icon src="https://commons.wikimedia.org/wiki/Special:FilePath/TNT_Sports_Premium_%28Argentina%29.png?width=512"/>
   </channel>
   <channel id="dsports.ar">
     <display-name lang="es">DSports AR</display-name>
+    <icon src="https://commons.wikimedia.org/wiki/Special:FilePath/DSports_logo_2022.png?width=512"/>
   </channel>
   <channel id="espn.cl">
     <display-name lang="es">ESPN CL</display-name>
+    <icon src="https://commons.wikimedia.org/wiki/Special:FilePath/ESPN_wordmark.svg?width=512"/>
   </channel>
   <channel id="espn2.cl">
     <display-name lang="es">ESPN 2 CL</display-name>
+    <icon src="https://commons.wikimedia.org/wiki/Special:FilePath/ESPN2_logo.svg?width=512"/>
   </channel>
   <channel id="espn3.cl">
     <display-name lang="es">ESPN 3 CL</display-name>
+    <icon src="https://commons.wikimedia.org/wiki/Special:FilePath/ESPN3_logo.svg?width=512"/>
   </channel>
   <channel id="espn4.cl">
     <display-name lang="es">ESPN 4 CL</display-name>
+    <icon src="https://commons.wikimedia.org/wiki/Special:FilePath/ESPN_4_logo.svg?width=512"/>
   </channel>
   <channel id="espn5.cl">
     <display-name lang="es">ESPN 5 CL</display-name>
+    <icon src="https://commons.wikimedia.org/wiki/Special:FilePath/ESPN_5_logo.svg?width=512"/>
   </channel>
   <channel id="espn6.cl">
     <display-name lang="es">ESPN 6 CL</display-name>
+    <icon src="https://commons.wikimedia.org/wiki/Special:FilePath/ESPN_6_logo.svg?width=512"/>
   </channel>
   <channel id="espn7.cl">
     <display-name lang="es">ESPN 7 CL</display-name>
+    <icon src="https://commons.wikimedia.org/wiki/Special:FilePath/ESPN_7_logo.svg?width=512"/>
   </channel>
   <channel id="espnpremium.cl">
     <display-name lang="es">ESPN Premium CL</display-name>
+    <icon src="https://commons.wikimedia.org/wiki/Special:FilePath/ESPN_Premium_logo.svg?width=512"/>
   </channel>
   <channel id="tntsports.cl">
     <display-name lang="es">TNT Sports CL</display-name>
+    <icon src="https://commons.wikimedia.org/wiki/Special:FilePath/TNT_Sports_%282023%29.svg?width=512"/>
   </channel>
   <channel id="dsports.cl">
     <display-name lang="es">DSports CL</display-name>
+    <icon src="https://commons.wikimedia.org/wiki/Special:FilePath/DSports_logo_2022.png?width=512"/>
   </channel>
   <programme start="20261230060000 +0100" stop="20261230063000 +0100" channel="espn.ar">
     <title lang="es">SportsCenter - Especial Fórmula 1</title>
